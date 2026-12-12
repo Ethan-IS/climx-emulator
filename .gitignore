@@ -39,6 +39,8 @@
 *.sqlite*
 *.cache
 *.png
+!/docs/figures/v19-txx.png
+!/docs/figures/v19-skill.png
 *.bin
 
 # Local identity, secrets and tools

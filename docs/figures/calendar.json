@@ -1,0 +1,28 @@
+{
+  "index": "GSL",
+  "start_year": 2015,
+  "variance_threshold": 1e-06,
+  "folds": {
+    "ssp126": {
+      "land_cells": 1746,
+      "eligible_to_2099": 603,
+      "eligible_to_2100": 1140,
+      "newly_eligible": 537,
+      "newly_eligible_365_to_364": 536
+    },
+    "ssp370": {
+      "land_cells": 1746,
+      "eligible_to_2099": 632,
+      "eligible_to_2100": 1169,
+      "newly_eligible": 537,
+      "newly_eligible_365_to_364": 537
+    },
+    "ssp585": {
+      "land_cells": 1746,
+      "eligible_to_2099": 647,
+      "eligible_to_2100": 1190,
+      "newly_eligible": 543,
+      "newly_eligible_365_to_364": 535
+    }
+  }
+}

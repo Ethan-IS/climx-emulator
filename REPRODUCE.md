@@ -1,5 +1,7 @@
 # 실행과 검증
 
+[ClimX Emulator](README.ko.md) · [English](REPRODUCE.en.md)
+
 각 절은 저장소 루트에서 시작한다. 실험 사본은 Git에서 제외되는 `runs/` 아래에 만든다. [준비 도구](tools/prepare_run.py)는 기존 실행 폴더를 덮어쓰지 않는다.
 
 | 목적 | 필요한 자료 | 확인하는 내용 |
@@ -118,3 +120,20 @@ python tools/verify.py --submission runs/native/outputs/ClimX-V19/submission_cli
 | V19 재현에 쓰는 고정값 | [이전 실험 설정](records/inputs) · [예측 설정과 타일 기록](records/v19) |
 
 과거 실험용 스크립트 중 일부는 해당 버전의 중간 결과나 당시 재현 ZIP의 디렉터리 배치를 전제로 한다. 제출 시점의 모델 소스와 해시를 보존하기 위해 원래 디렉터리 구조를 유지했다.
+
+## 6. 그림 다시 만들기
+
+[시각화 코드](docs/figures/render.py)는 [시나리오별 검증 점수](outputs/ClimX-V19/V19-paired-validation.json)를 읽어 두 기간의 지표별 점수 변화를 그린다. 그래프만 그릴 때는 NumPy와 Matplotlib만 있으면 된다. 2절에서 만든 가상 환경에서도 실행할 수 있다.
+
+```sh
+python docs/figures/render.py
+```
+
+기존 실험 루트를 1절처럼 설정했다면 아래 명령으로 지도와 [생육기간 집계](docs/figures/calendar.json)도 다시 만들 수 있다. 실행하면 `docs/figures/`의 그림 두 개와 집계 JSON을 덮어쓴다.
+
+```sh
+CACHE="$(git config --local --get climx.cacheRoot)"
+python docs/figures/render.py --cache-root "$CACHE"
+```
+
+지도는 V19 제출 파일의 SHA-256을 확인한 뒤 TXx를 연도·위도·경도 순서로 배치하고 2080~2099년 평균을 섭씨로 환산해 Equal Earth 도법으로 그린다. 생육기간(GSL)은 보류한 각 시나리오에서 2100년 포함 여부에 따라 정답의 분산이 채점 기준을 넘는 격자 수를 집계한다. 같은 격자라도 시나리오가 다르면 별도 건으로 센다.
