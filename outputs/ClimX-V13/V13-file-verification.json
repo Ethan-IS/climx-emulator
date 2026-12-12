@@ -1,0 +1,119 @@
+{
+  "filename": "submission_climx_native_v13.parquet",
+  "bytes": 153995782,
+  "sha256": "e527ff990e2bc47dcc0b8f99334c8a17862ef67d46d031c9a72decc91476bdb4",
+  "rows": 4755456,
+  "index_columns": [
+    "TXx",
+    "TNn",
+    "SU",
+    "TR",
+    "FD",
+    "ID",
+    "WSDI",
+    "CSDI",
+    "GSL",
+    "Rx5day",
+    "CDD",
+    "CWD",
+    "R95p",
+    "R10mm",
+    "SDII"
+  ],
+  "r10mm_nonzero_rows": 4526636,
+  "ranges": {
+    "TXx": {
+      "min": 246.2113037109375,
+      "max": 326.1917724609375
+    },
+    "TNn": {
+      "min": 200.0350799560547,
+      "max": 301.205078125
+    },
+    "SU": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "TR": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "FD": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "ID": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "WSDI": {
+      "min": 0.0,
+      "max": 364.796875
+    },
+    "CSDI": {
+      "min": 0.0,
+      "max": 71.265625
+    },
+    "GSL": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "Rx5day": {
+      "min": 1.7400193214416504,
+      "max": 531.93505859375
+    },
+    "CDD": {
+      "min": 2.453125,
+      "max": 360.078125
+    },
+    "CWD": {
+      "min": 0.140625,
+      "max": 218.796875
+    },
+    "R95p": {
+      "min": 5.910254955291748,
+      "max": 1466.669189453125
+    },
+    "R10mm": {
+      "min": 0.0,
+      "max": 254.296875
+    },
+    "SDII": {
+      "min": 0.1630403697490692,
+      "max": 23.585695266723633
+    }
+  },
+  "elapsed_seconds": 0.5345671249961015,
+  "target": "ssp245",
+  "candidate": "night-independent-cold-tail",
+  "members": 64,
+  "tiles": 96,
+  "independently_replayed_rows": 49536,
+  "changed_rows_from_v12": {
+    "TXx": 0,
+    "TNn": 4698090,
+    "SU": 0,
+    "TR": 1721801,
+    "FD": 1908724,
+    "ID": 0,
+    "WSDI": 0,
+    "CSDI": 1721053,
+    "GSL": 0,
+    "Rx5day": 0,
+    "CDD": 0,
+    "CWD": 0,
+    "R95p": 0,
+    "R10mm": 0,
+    "SDII": 0
+  },
+  "v12_sha256": "ca79da01a5f2cae1991125dd7a63b5819107887214a5be86b3f3a213f26f9895",
+  "validation_sha256": "6e0f39e81c5ec0bcf9002a936065e8716fcaf26f85bcefe268705723bffcec0f",
+  "forecast_elapsed_seconds": 2199.1068707499944,
+  "sources": {
+    "night_targets.py": "6dd2d09b364046d735612702cc0dcbc16cd43a8bedf3ed060f010d7aa72ba620",
+    "night_replay.py": "78b409e60c73aada4f8eda6363582a800f6e4707103a08023c80edc7a25f9450",
+    "night_cold_archive.py": "64ffd87e129b377968a8c04bd2e77291637977cefd31aa5c7bd0f12dd3082713",
+    "night_cold_fit.py": "34184ec83aebd1f091b05ef4a554a04eda96326bcb7d6a5fe6cd365a14fc5c2d",
+    "run_night_v13.py": "97920abd67ed6cbcea6eb6f66fda4a0474f0def9f1a4f3400595c4e4c1b59397"
+  }
+}

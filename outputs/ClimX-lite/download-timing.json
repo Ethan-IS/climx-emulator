@@ -1,0 +1,57 @@
+{
+  "repository": "https://huggingface.co/datasets/isp-uv-es/ClimX",
+  "revision": "262ab0501be8808e909e768e489926356f6639e8",
+  "seconds": 17.197286375041585,
+  "bytes": 707644019,
+  "files": [
+    {
+      "name": "NorESM2-MM_r1i1p1f1_with_forcing_subsampled_16_forcings_all.nc",
+      "bytes": 26148177,
+      "sha256": "15d7983641c96fe0505d2420aa0b7a795542693ec4d0d5bae73ddfe05320bbaf",
+      "seconds": 2.8330560000031255,
+      "cached": false
+    },
+    {
+      "name": "NorESM2-MM_r1i1p1f1_with_forcing_subsampled_16_hist_train_1850_1931.nc",
+      "bytes": 130742102,
+      "sha256": "97abc237a69b29ffb0bc6972135cc7fc0e8db44a8a73ddfd88debb47c2d221e9",
+      "seconds": 11.812570583017077,
+      "cached": false
+    },
+    {
+      "name": "NorESM2-MM_r1i1p1f1_with_forcing_subsampled_16_hist_train_1932_2014.nc",
+      "bytes": 132229080,
+      "sha256": "a2d081422f876def6f4bc5607884f4d89681523e337fc3a903872903efebbebf",
+      "seconds": 12.48573779198341,
+      "cached": false
+    },
+    {
+      "name": "NorESM2-MM_r1i1p1f1_with_forcing_subsampled_16_test_forcings_ssp245.nc",
+      "bytes": 6263403,
+      "sha256": "0a269af082d18d68ee7934618b80218144054b4f5a3c8fbf1fb89e858d5af520",
+      "seconds": 1.6521352080162615,
+      "cached": false
+    },
+    {
+      "name": "NorESM2-MM_r1i1p1f1_with_forcing_subsampled_16_train_ssp126.nc",
+      "bytes": 137521078,
+      "sha256": "f72d48861e15b82df6d38bd9b3eae4555fd4399fdc006ee540313315cb4258da",
+      "seconds": 9.0009470829973,
+      "cached": false
+    },
+    {
+      "name": "NorESM2-MM_r1i1p1f1_with_forcing_subsampled_16_train_ssp370.nc",
+      "bytes": 137385065,
+      "sha256": "6b765ae7cfa09fffa0a3bfa9d950f6529ad43609f3dbe25615d5f61db506c80d",
+      "seconds": 12.519285832997411,
+      "cached": false
+    },
+    {
+      "name": "NorESM2-MM_r1i1p1f1_with_forcing_subsampled_16_train_ssp585.nc",
+      "bytes": 137355114,
+      "sha256": "225fd09573a9816acf331c79193d594596b51c4e0de39d5f3d3bbe769d240cd5",
+      "seconds": 6.020103249989916,
+      "cached": false
+    }
+  ]
+}

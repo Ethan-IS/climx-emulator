@@ -1,0 +1,40 @@
+{
+  "exact": true,
+  "fields": {
+    "tas": {
+      "compared_values": 108480384,
+      "standard_seconds": 0.9073951240000042,
+      "monthly_seconds": 0.36205737500000623
+    },
+    "tasmin": {
+      "compared_values": 108480384,
+      "standard_seconds": 2.59940937500005,
+      "monthly_seconds": 0.8748508759999822
+    },
+    "tasmax": {
+      "compared_values": 108480384,
+      "standard_seconds": 2.3094668749999983,
+      "monthly_seconds": 1.1379100000000335
+    },
+    "pr": {
+      "compared_values": 108480384,
+      "standard_seconds": 10.646401207999986,
+      "monthly_seconds": 4.446870625000031
+    },
+    "huss": {
+      "compared_values": 108480384,
+      "standard_seconds": 0.5765369160000091,
+      "monthly_seconds": 0.33131854099997327
+    },
+    "psl": {
+      "compared_values": 108480384,
+      "standard_seconds": 0.3377999169999839,
+      "monthly_seconds": 0.24871391700003187
+    },
+    "sfcWind": {
+      "compared_values": 108480384,
+      "standard_seconds": 0.5145640819999926,
+      "monthly_seconds": 0.19155949999998256
+    }
+  }
+}

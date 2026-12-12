@@ -1,0 +1,18 @@
+{
+  "selected": "historical-pattern",
+  "best_tested": "historical-pattern",
+  "score_deltas_by_case": {
+    "historical-pattern": [
+      0.0004448170592329659,
+      0.0013264075869187653
+    ],
+    "historical-cool": [
+      0.00016917050292989538,
+      0.0010512354186556772
+    ]
+  },
+  "mean_deltas": {
+    "historical-pattern": 0.0008856123230758656,
+    "historical-cool": 0.0006102029607927863
+  }
+}

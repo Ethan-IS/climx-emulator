@@ -1,0 +1,3192 @@
+{
+  "audit/ssp245/96": [
+    {
+      "case": "ssp245",
+      "row": 130,
+      "members": 96,
+      "config": "b7de260811fca9278080fe1e0122fe4bcb4c2ae4eddd303277c8f39755583c75",
+      "sha256": "f54278a32433205bbe95d04bdd5074b6c06bac3f64803cd77bab57201ecc7d1b",
+      "rain_and_init_seconds": 434.8136542499997,
+      "temperature_seconds": 801.4478597919806,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00010272814688505605,
+          0.02867536060512066
+        ],
+        "psl": [
+          97170.1640625,
+          105582.3515625
+        ],
+        "sfcWind": [
+          0.2806495726108551,
+          26.65723419189453
+        ]
+      },
+      "cells": 576,
+      "seconds": 1254.4391750829527,
+      "official_daily_indices": true
+    }
+  ],
+  "native/ssp245/96": [
+    {
+      "case": "ssp245",
+      "row": 0,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "b608b15cda9426997db6f7a13afe3d288b0b0a48ac5b4852443b292793d9c942",
+      "rain_and_init_seconds": 400.9226207920001,
+      "temperature_seconds": 708.3987559580128,
+      "auxiliary_ranges": {
+        "huss": [
+          7.267657338161371e-07,
+          0.00210747541859746
+        ],
+        "psl": [
+          95275.8125,
+          105594.90625
+        ],
+        "sfcWind": [
+          0.6795089840888977,
+          17.326431274414062
+        ]
+      },
+      "cells": 576,
+      "seconds": 1123.3310628340114,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 2,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "24491ce4a883910926ceaf17411d3e0f7e7444ead4acffe5b3f0523ac7cb662b",
+      "rain_and_init_seconds": 432.98911533301,
+      "temperature_seconds": 693.4178108330234,
+      "auxiliary_ranges": {
+        "huss": [
+          5.726609515477321e-07,
+          0.0028891609981656075
+        ],
+        "psl": [
+          94216.40625,
+          105555.8359375
+        ],
+        "sfcWind": [
+          0.6793283820152283,
+          21.94731903076172
+        ]
+      },
+      "cells": 576,
+      "seconds": 1139.207596332999,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 4,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "36f59cfbfdf71380d0ff03707a64e4cb3fffd1fe465b25f5d1a89a26f9a4c663",
+      "rain_and_init_seconds": 452.1098694590037,
+      "temperature_seconds": 685.9147432909813,
+      "auxiliary_ranges": {
+        "huss": [
+          4.6033937906031497e-07,
+          0.004436146467924118
+        ],
+        "psl": [
+          93131.859375,
+          105910.3671875
+        ],
+        "sfcWind": [
+          0.6912684440612793,
+          29.029193878173828
+        ]
+      },
+      "cells": 576,
+      "seconds": 1150.9011022920022,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 6,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "3fff166a3d027175962818ec7420c9bc9afb01f128be932d2e208d848c7e428e",
+      "rain_and_init_seconds": 469.65578454197384,
+      "temperature_seconds": 673.6368802500074,
+      "auxiliary_ranges": {
+        "huss": [
+          1.2185690820842865e-06,
+          0.0045697963796556
+        ],
+        "psl": [
+          92043.7109375,
+          106050.4140625
+        ],
+        "sfcWind": [
+          0.6930756568908691,
+          28.595661163330078
+        ]
+      },
+      "cells": 576,
+      "seconds": 1154.3737821669783,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 8,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "2b7bffb36debe3c4b85283e6c0510226b9cae5893c4a1a1c0f141ff49792ab53",
+      "rain_and_init_seconds": 388.30729441705626,
+      "temperature_seconds": 675.7420720409718,
+      "auxiliary_ranges": {
+        "huss": [
+          7.977205314091407e-07,
+          0.00449893344193697
+        ],
+        "psl": [
+          91642.296875,
+          105969.296875
+        ],
+        "sfcWind": [
+          0.6735300421714783,
+          27.310075759887695
+        ]
+      },
+      "cells": 576,
+      "seconds": 1083.6092892080196,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 10,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "331ee3df6a0f027bfa2ea4f315919f731d39fbb66c973afb2e82f7e0e9f4a20b",
+      "rain_and_init_seconds": 390.731280707987,
+      "temperature_seconds": 737.1272333330126,
+      "auxiliary_ranges": {
+        "huss": [
+          6.175837370392401e-07,
+          0.00455977488309145
+        ],
+        "psl": [
+          91635.6953125,
+          105971.765625
+        ],
+        "sfcWind": [
+          0.6567602157592773,
+          25.03053855895996
+        ]
+      },
+      "cells": 576,
+      "seconds": 1148.2192980410182,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 12,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "c2df3fa03e001bbbeac1ecc6525b5b402fbb310e7aacaed64c9e8842f2319b91",
+      "rain_and_init_seconds": 376.2515714170295,
+      "temperature_seconds": 762.3271088749752,
+      "auxiliary_ranges": {
+        "huss": [
+          6.723410592712753e-07,
+          0.004545428790152073
+        ],
+        "psl": [
+          91340.8671875,
+          105880.6953125
+        ],
+        "sfcWind": [
+          0.2730049192905426,
+          27.493566513061523
+        ]
+      },
+      "cells": 576,
+      "seconds": 1156.7521121249883,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 14,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "b3b2add6be06c2bf6766f0082026b049f5bfcb2b611d55c694bf3e8965b4b9b1",
+      "rain_and_init_seconds": 569.571221790975,
+      "temperature_seconds": 981.853956624982,
+      "auxiliary_ranges": {
+        "huss": [
+          6.187784720168565e-07,
+          0.004735302180051804
+        ],
+        "psl": [
+          91527.0,
+          105830.4375
+        ],
+        "sfcWind": [
+          0.23246820271015167,
+          27.495725631713867
+        ]
+      },
+      "cells": 576,
+      "seconds": 1569.547141832998,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 16,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "5c481bfaef20e32d97e6697aed7e794ae2ac3e4da5c9997b565d4f145e847f95",
+      "rain_and_init_seconds": 596.5797175000189,
+      "temperature_seconds": 961.2798215000075,
+      "auxiliary_ranges": {
+        "huss": [
+          5.159361649020866e-07,
+          0.0048650288954377174
+        ],
+        "psl": [
+          91042.921875,
+          105768.203125
+        ],
+        "sfcWind": [
+          0.22843089699745178,
+          29.39534568786621
+        ]
+      },
+      "cells": 576,
+      "seconds": 1578.3647837080061,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 18,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "cd626f821655a381b62f23ad1d3cda0376ffbb4f727cb036909f8a0ffe24bd63",
+      "rain_and_init_seconds": 424.4171343749622,
+      "temperature_seconds": 773.8882264160202,
+      "auxiliary_ranges": {
+        "huss": [
+          1.2046980373270344e-06,
+          0.004920592065900564
+        ],
+        "psl": [
+          90480.2421875,
+          105690.21875
+        ],
+        "sfcWind": [
+          0.24344311654567719,
+          30.38028335571289
+        ]
+      },
+      "cells": 576,
+      "seconds": 1217.013941040961,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 20,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "c729fe1abd205768142fb4a1a0eeb17013aad064ca5aaf3f6c6130177a3da095",
+      "rain_and_init_seconds": 636.6556721249945,
+      "temperature_seconds": 938.9020592909656,
+      "auxiliary_ranges": {
+        "huss": [
+          1.6743678088460001e-06,
+          0.005152528639882803
+        ],
+        "psl": [
+          90460.28125,
+          105286.2265625
+        ],
+        "sfcWind": [
+          0.2235907018184662,
+          31.98492431640625
+        ]
+      },
+      "cells": 576,
+      "seconds": 1594.1145573329995,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 22,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "c51ec44ef06588719a2b8c287a982edf53a18d1e3f74abc1ef4da6075f762025",
+      "rain_and_init_seconds": 624.3641670829966,
+      "temperature_seconds": 935.0522911669686,
+      "auxiliary_ranges": {
+        "huss": [
+          3.4304098335269373e-06,
+          0.005162496585398912
+        ],
+        "psl": [
+          90824.6484375,
+          104824.59375
+        ],
+        "sfcWind": [
+          0.2609521746635437,
+          32.295677185058594
+        ]
+      },
+      "cells": 576,
+      "seconds": 1578.6586335829925,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 24,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "206cbda3619ef7be9120a35c74b3dd0c061f8a26753b95b1619bed2af79d6ac1",
+      "rain_and_init_seconds": 665.1999083749834,
+      "temperature_seconds": 994.7562399590388,
+      "auxiliary_ranges": {
+        "huss": [
+          1.4309196558315307e-05,
+          0.0054906681180000305
+        ],
+        "psl": [
+          90886.65625,
+          104692.1640625
+        ],
+        "sfcWind": [
+          0.29189592599868774,
+          31.15372085571289
+        ]
+      },
+      "cells": 576,
+      "seconds": 1681.9028077920084,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 26,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "d67de6cf926c2a1d1736d3bdba24078419066b289e5d3910209562ebda6438a8",
+      "rain_and_init_seconds": 642.927051042032,
+      "temperature_seconds": 991.1896708330023,
+      "auxiliary_ranges": {
+        "huss": [
+          7.744864706182852e-05,
+          0.0057863206602633
+        ],
+        "psl": [
+          90899.8203125,
+          104802.078125
+        ],
+        "sfcWind": [
+          0.2857249677181244,
+          32.079044342041016
+        ]
+      },
+      "cells": 576,
+      "seconds": 1652.5739797500428,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 28,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "0453edd131e7554394a88751470b4385102bb87df0f818cadfa5f875d9b23118",
+      "rain_and_init_seconds": 683.7910890000057,
+      "temperature_seconds": 983.6365906670108,
+      "auxiliary_ranges": {
+        "huss": [
+          9.138466703006998e-05,
+          0.006276468746364117
+        ],
+        "psl": [
+          90686.6796875,
+          104872.40625
+        ],
+        "sfcWind": [
+          0.27582013607025146,
+          27.856735229492188
+        ]
+      },
+      "cells": 576,
+      "seconds": 1685.3977902079932,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 30,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "021e77096a65226071e6b2e634818b04335af2c3858f2d24a8deb1fe6d7a839e",
+      "rain_and_init_seconds": 653.6360590830445,
+      "temperature_seconds": 949.0947880829917,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0001320184237556532,
+          0.006661407183855772
+        ],
+        "psl": [
+          90775.953125,
+          104890.25
+        ],
+        "sfcWind": [
+          0.261652410030365,
+          27.689178466796875
+        ]
+      },
+      "cells": 576,
+      "seconds": 1621.1034573750221,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 32,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "936e0b0f3005af5fac6be92d5881a67f6775bfb9f554fb052bd567f5c72fc429",
+      "rain_and_init_seconds": 641.9138786670519,
+      "temperature_seconds": 937.2845102079445,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00022888607054483145,
+          0.007105483207851648
+        ],
+        "psl": [
+          90990.0390625,
+          104827.6484375
+        ],
+        "sfcWind": [
+          0.40547269582748413,
+          28.66774559020996
+        ]
+      },
+      "cells": 576,
+      "seconds": 1594.5575535829994,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 34,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "275e2bb5de291bf5645a132868ebe23fd606edb14832cb7ddf41692f5276b7ff",
+      "rain_and_init_seconds": 552.4771420420147,
+      "temperature_seconds": 951.1008555410081,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00039196363650262356,
+          0.008454520255327225
+        ],
+        "psl": [
+          91533.5,
+          104920.7734375
+        ],
+        "sfcWind": [
+          0.5242291688919067,
+          28.363605499267578
+        ]
+      },
+      "cells": 576,
+      "seconds": 1522.7812477920088,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 36,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "ee1086bd9c3a409d969c7a137832f2ec18eca3f3612a293cb9bd3ba0aa526795",
+      "rain_and_init_seconds": 584.1330301670241,
+      "temperature_seconds": 925.6695592079777,
+      "auxiliary_ranges": {
+        "huss": [
+          0.000831777520943433,
+          0.011148562654852867
+        ],
+        "psl": [
+          91865.390625,
+          105028.21875
+        ],
+        "sfcWind": [
+          0.49262863397598267,
+          29.22630500793457
+        ]
+      },
+      "cells": 576,
+      "seconds": 1527.33128975,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 38,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "ed1266383356723966e903668d801c9a3235dc4be3e8ec90a16009b8f2c10ecf",
+      "rain_and_init_seconds": 590.1386792910052,
+      "temperature_seconds": 924.3097895839601,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0012352848425507545,
+          0.01276705414056778
+        ],
+        "psl": [
+          92112.1875,
+          105252.0
+        ],
+        "sfcWind": [
+          0.6156793832778931,
+          28.027788162231445
+        ]
+      },
+      "cells": 576,
+      "seconds": 1529.9277778330143,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 40,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "dcb5de19c6ef2c86ca2b5989efd21ad7b56edb033b169546809b37d26aad42a6",
+      "rain_and_init_seconds": 542.3741187920095,
+      "temperature_seconds": 872.7131956249941,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0012588233221322298,
+          0.01405688002705574
+        ],
+        "psl": [
+          93086.9609375,
+          105411.1875
+        ],
+        "sfcWind": [
+          0.3851649761199951,
+          27.250965118408203
+        ]
+      },
+      "cells": 576,
+      "seconds": 1431.0410015420057,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 42,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "bfb2d384c9fc7285251aaaa179a5cde2e3c628ee7706688533f5a3726d84ef6d",
+      "rain_and_init_seconds": 563.528681249998,
+      "temperature_seconds": 843.9881706250017,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00092782435240224,
+          0.014367904514074326
+        ],
+        "psl": [
+          93257.3125,
+          105550.6015625
+        ],
+        "sfcWind": [
+          0.37727901339530945,
+          27.907201766967773
+        ]
+      },
+      "cells": 576,
+      "seconds": 1423.5021747080027,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 44,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "c3f003b814d94bb180fabc453d6cb07eda1bdd81d23a7527fe8cdfc9a771f6a2",
+      "rain_and_init_seconds": 544.0205668749986,
+      "temperature_seconds": 835.2922624999774,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0009737400687299669,
+          0.014488003216683865
+        ],
+        "psl": [
+          93275.4453125,
+          105739.1640625
+        ],
+        "sfcWind": [
+          0.41387495398521423,
+          27.661277770996094
+        ]
+      },
+      "cells": 576,
+      "seconds": 1393.4842677079723,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 46,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "b75a5c7227414ce1e09cd1a769ab090bac5f5a94e572a0b4395cc88695991275",
+      "rain_and_init_seconds": 462.1452303339611,
+      "temperature_seconds": 838.5555806659977,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0011074914364144206,
+          0.01547166146337986
+        ],
+        "psl": [
+          93902.6875,
+          105784.390625
+        ],
+        "sfcWind": [
+          0.3869760036468506,
+          26.483417510986328
+        ]
+      },
+      "cells": 576,
+      "seconds": 1317.1024105419638,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 48,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "01420d800f9d29615e1f00719820a0a4fcbb94aaab0c55afef857b5e94208436",
+      "rain_and_init_seconds": 486.4866805829806,
+      "temperature_seconds": 820.0882470419747,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0010347450152039528,
+          0.017468614503741264
+        ],
+        "psl": [
+          94534.6328125,
+          105783.5390625
+        ],
+        "sfcWind": [
+          0.5316178798675537,
+          26.625244140625
+        ]
+      },
+      "cells": 576,
+      "seconds": 1325.1872640000074,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 50,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "601c486e971f573ea56bb011f6e3f6c2466467ad3a26f3e8eed598902e3e233a",
+      "rain_and_init_seconds": 482.4608923330088,
+      "temperature_seconds": 824.0995257920003,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0013436087174341083,
+          0.019194571301341057
+        ],
+        "psl": [
+          95085.6640625,
+          105734.015625
+        ],
+        "sfcWind": [
+          0.45074889063835144,
+          25.644405364990234
+        ]
+      },
+      "cells": 576,
+      "seconds": 1325.301668207976,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 52,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "952f62768be525c32f0c88e67f4aa3479384db868385a262fb1be2da9bf2c742",
+      "rain_and_init_seconds": 501.38782341597835,
+      "temperature_seconds": 987.966425459017,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0012641442008316517,
+          0.020227104425430298
+        ],
+        "psl": [
+          95512.765625,
+          105622.453125
+        ],
+        "sfcWind": [
+          0.41083043813705444,
+          25.534868240356445
+        ]
+      },
+      "cells": 576,
+      "seconds": 1509.0553190410137,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 54,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "04fbe2bebf8e50bfad69c09989fa5843d320117a286ba8f4083921bcb13f769f",
+      "rain_and_init_seconds": 539.8981285840273,
+      "temperature_seconds": 993.2816139999777,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0013310491340234876,
+          0.02135336957871914
+        ],
+        "psl": [
+          95461.65625,
+          105461.609375
+        ],
+        "sfcWind": [
+          0.31083327531814575,
+          25.3420467376709
+        ]
+      },
+      "cells": 576,
+      "seconds": 1546.7481262920192,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 56,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "f51bfd5a4c10845ab0a6dcd959e2f02137cc661f499e084ddd7ec43666e5ae68",
+      "rain_and_init_seconds": 541.4965755830053,
+      "temperature_seconds": 985.1384279169724,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0008882013498805463,
+          0.022649630904197693
+        ],
+        "psl": [
+          95693.578125,
+          105250.4296875
+        ],
+        "sfcWind": [
+          0.37666192650794983,
+          25.052032470703125
+        ]
+      },
+      "cells": 576,
+      "seconds": 1545.331093041983,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 58,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "8b51385db7b8d755614b93aa7bd7e01edaa84137a671004f71b52de80d414bba",
+      "rain_and_init_seconds": 515.5423637080239,
+      "temperature_seconds": 770.0306049999781,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0009966448415070772,
+          0.023318976163864136
+        ],
+        "psl": [
+          96054.8671875,
+          105049.4921875
+        ],
+        "sfcWind": [
+          0.3926551640033722,
+          24.657445907592773
+        ]
+      },
+      "cells": 576,
+      "seconds": 1296.0997977079824,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 60,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "338224396b99d4a975ede20c18472b11328b92109c2e20578117d7b111c9a031",
+      "rain_and_init_seconds": 530.1269956670003,
+      "temperature_seconds": 619.0695022500004,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0007383033516816795,
+          0.02369372732937336
+        ],
+        "psl": [
+          96773.09375,
+          104828.8671875
+        ],
+        "sfcWind": [
+          0.4497269093990326,
+          24.378280639648438
+        ]
+      },
+      "cells": 576,
+      "seconds": 1158.6497760420316,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 62,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "94c98711d5ccf516a99ebdcd4c48ae44e2bb5e57eabdc07e004ea74526f947b9",
+      "rain_and_init_seconds": 529.6406647500116,
+      "temperature_seconds": 620.383638416999,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0009543222840875387,
+          0.02415245957672596
+        ],
+        "psl": [
+          96806.75,
+          104648.0234375
+        ],
+        "sfcWind": [
+          0.28938108682632446,
+          23.839059829711914
+        ]
+      },
+      "cells": 576,
+      "seconds": 1157.3806091250153,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 64,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "3f7edfd752690ab7d2225d85769b48f7e14384e93ad6df300a1959be4ca2476b",
+      "rain_and_init_seconds": 272.22062774997903,
+      "temperature_seconds": 362.345254416985,
+      "auxiliary_ranges": {
+        "huss": [
+          0.000544257927685976,
+          0.024604272097349167
+        ],
+        "psl": [
+          96537.9765625,
+          104496.03125
+        ],
+        "sfcWind": [
+          0.3822769820690155,
+          23.48863983154297
+        ]
+      },
+      "cells": 576,
+      "seconds": 639.5879240420181,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 66,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "41f841a33303bf7a773338e48244518d26084c238d6ece69c086b75f20828ebc",
+      "rain_and_init_seconds": 255.42885670799296,
+      "temperature_seconds": 354.30478916701395,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00034234256600029767,
+          0.02491721697151661
+        ],
+        "psl": [
+          96916.71875,
+          104309.2890625
+        ],
+        "sfcWind": [
+          0.3653760254383087,
+          25.770200729370117
+        ]
+      },
+      "cells": 576,
+      "seconds": 614.2294617919833,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 68,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "1026a99dee593735f2c0007331d2372c6e08c7e6c77f0da1a59a078ce2a305b4",
+      "rain_and_init_seconds": 255.88487770798383,
+      "temperature_seconds": 356.9917073340039,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0003339164541102946,
+          0.026171760633587837
+        ],
+        "psl": [
+          96476.4140625,
+          104170.609375
+        ],
+        "sfcWind": [
+          0.4101993441581726,
+          25.304691314697266
+        ]
+      },
+      "cells": 576,
+      "seconds": 617.4228077500011,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 70,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "dc0d2a704d08eca7a9140b7fef8ecd65f96bd9422e13731fd813c45e997f0337",
+      "rain_and_init_seconds": 539.3907686250168,
+      "temperature_seconds": 637.4546712089796,
+      "auxiliary_ranges": {
+        "huss": [
+          0.000426198763307184,
+          0.026942389085888863
+        ],
+        "psl": [
+          95909.7109375,
+          104168.0546875
+        ],
+        "sfcWind": [
+          0.39556315541267395,
+          24.45309066772461
+        ]
+      },
+      "cells": 576,
+      "seconds": 1183.4033178340178,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 72,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "d704fd11812f9af3d2cda8fb707c4350d46028f2224dad98a782503400cd216a",
+      "rain_and_init_seconds": 506.4965498330421,
+      "temperature_seconds": 771.4246342499973,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0005012892070226371,
+          0.027342671528458595
+        ],
+        "psl": [
+          96536.1796875,
+          104103.7890625
+        ],
+        "sfcWind": [
+          0.32813704013824463,
+          25.124568939208984
+        ]
+      },
+      "cells": 576,
+      "seconds": 1288.9098339580232,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 74,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "e824154f4ca6df2df929d031de52054e959cd4d2a05507dc5443a6ba8be70e5b",
+      "rain_and_init_seconds": 517.2377212080173,
+      "temperature_seconds": 820.4899033329566,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0005166486371308565,
+          0.029684415087103844
+        ],
+        "psl": [
+          96676.5078125,
+          103900.578125
+        ],
+        "sfcWind": [
+          0.366294264793396,
+          23.71650505065918
+        ]
+      },
+      "cells": 576,
+      "seconds": 1349.2414681660011,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 76,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "45451991bf6d2417f6dd2b4f0f537d5599c856f68c31453b146a37adc7b25e46",
+      "rain_and_init_seconds": 511.9425914589665,
+      "temperature_seconds": 862.6426407080144,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0005088248290121555,
+          0.029960082843899727
+        ],
+        "psl": [
+          96648.15625,
+          103472.0234375
+        ],
+        "sfcWind": [
+          0.267040878534317,
+          24.889238357543945
+        ]
+      },
+      "cells": 576,
+      "seconds": 1386.3323321669595,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 78,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "8a68506e69f65ae686a7f7badee88739e150d19fb46270e79caa637ce2163df0",
+      "rain_and_init_seconds": 531.3060969160288,
+      "temperature_seconds": 894.7729620839818,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0006808006437495351,
+          0.029504021629691124
+        ],
+        "psl": [
+          96672.7578125,
+          103246.6171875
+        ],
+        "sfcWind": [
+          0.33495044708251953,
+          23.602811813354492
+        ]
+      },
+      "cells": 576,
+      "seconds": 1440.5944204160478,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 80,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "2b266bd0eb52637f4a0a7edd97fcfa54b30465a2d5b33ca2f0ac5f55a49a2065",
+      "rain_and_init_seconds": 564.6640798749868,
+      "temperature_seconds": 903.1398526249686,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0007550108130089939,
+          0.02726062946021557
+        ],
+        "psl": [
+          97648.8046875,
+          103097.671875
+        ],
+        "sfcWind": [
+          0.2919325828552246,
+          23.723102569580078
+        ]
+      },
+      "cells": 576,
+      "seconds": 1484.9130769589683,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 82,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "8209a3f3249ca40082912ea2a9f310e139b0cc17d8afc8ae9dcd16ac61548579",
+      "rain_and_init_seconds": 674.979298790975,
+      "temperature_seconds": 895.2641910000239,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0011367527768015862,
+          0.02667786180973053
+        ],
+        "psl": [
+          98076.0,
+          103060.875
+        ],
+        "sfcWind": [
+          0.3331299424171448,
+          22.47106170654297
+        ]
+      },
+      "cells": 576,
+      "seconds": 1591.4342336659902,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 84,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "f43ffd4aff079883c926aff36a4ac421b0f342f1c0ae01e801efb2eb0b790724",
+      "rain_and_init_seconds": 725.549216125044,
+      "temperature_seconds": 895.7675717920065,
+      "auxiliary_ranges": {
+        "huss": [
+          0.002352022333070636,
+          0.02654830925166607
+        ],
+        "psl": [
+          98424.15625,
+          102962.84375
+        ],
+        "sfcWind": [
+          0.30769672989845276,
+          21.162870407104492
+        ]
+      },
+      "cells": 576,
+      "seconds": 1640.1062871670001,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 86,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "c4dcbb9bc3d739d2640c8d845d448d59b3344bbde7ae79bbce8fcfa0d56f0345",
+      "rain_and_init_seconds": 663.3251022080076,
+      "temperature_seconds": 897.1542947089765,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0028144274838268757,
+          0.026504024863243103
+        ],
+        "psl": [
+          98858.8046875,
+          102775.59375
+        ],
+        "sfcWind": [
+          0.31889525055885315,
+          21.310924530029297
+        ]
+      },
+      "cells": 576,
+      "seconds": 1578.9015482499963,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 88,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "d6bde53505d05b66055ec94216dc4a7a55e21b5563960f7d70fdb320c6256b09",
+      "rain_and_init_seconds": 535.4274936249712,
+      "temperature_seconds": 1022.9124224590487,
+      "auxiliary_ranges": {
+        "huss": [
+          0.002674273680895567,
+          0.026222003623843193
+        ],
+        "psl": [
+          99263.1953125,
+          102627.921875
+        ],
+        "sfcWind": [
+          0.2718125879764557,
+          20.269960403442383
+        ]
+      },
+      "cells": 576,
+      "seconds": 1574.3739811250125,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 90,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "ea477afb761979bdd1d2b717693d29073139590fee605498aa58b3239cd6f7ba",
+      "rain_and_init_seconds": 498.97308804199565,
+      "temperature_seconds": 1021.2164758329745,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0030166783835738897,
+          0.025868766009807587
+        ],
+        "psl": [
+          99710.4375,
+          102433.6171875
+        ],
+        "sfcWind": [
+          0.28042155504226685,
+          18.92966651916504
+        ]
+      },
+      "cells": 576,
+      "seconds": 1538.0866189170047,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 92,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "744f6983f05e3ec43d10dea0d962d2e1c6efea8845ccfa3e32b9a39115a44b24",
+      "rain_and_init_seconds": 497.8525752919959,
+      "temperature_seconds": 1014.5916044160258,
+      "auxiliary_ranges": {
+        "huss": [
+          0.004179789684712887,
+          0.02553391270339489
+        ],
+        "psl": [
+          100012.6875,
+          102433.71875
+        ],
+        "sfcWind": [
+          0.2744036018848419,
+          18.25596809387207
+        ]
+      },
+      "cells": 576,
+      "seconds": 1534.080812332977,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 94,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "c5b2012c0305913229027b71dc47744a3eeb4a76ee7649f1bdc7c247fea9e01e",
+      "rain_and_init_seconds": 479.38403754198225,
+      "temperature_seconds": 995.9035037909634,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0030710981227457523,
+          0.025438925251364708
+        ],
+        "psl": [
+          100074.46875,
+          102460.21875
+        ],
+        "sfcWind": [
+          0.18542708456516266,
+          17.679712295532227
+        ]
+      },
+      "cells": 576,
+      "seconds": 1498.176774291962,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 96,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "8f88c272b6f1d51c40b89cdaff6cebad92fd9723665a172d7b8c73a3de5328a8",
+      "rain_and_init_seconds": 467.6463704589987,
+      "temperature_seconds": 980.7301764160511,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0025497458409518003,
+          0.025377953425049782
+        ],
+        "psl": [
+          100012.0625,
+          102416.9140625
+        ],
+        "sfcWind": [
+          0.24861100316047668,
+          17.643983840942383
+        ]
+      },
+      "cells": 576,
+      "seconds": 1468.9770885420148,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 98,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "a193675c1c8202d21504636e08e485f2480fa89c06d46b1bbf04d08e2bdc585e",
+      "rain_and_init_seconds": 477.12180441699456,
+      "temperature_seconds": 935.86573929101,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0018470247741788626,
+          0.025593582540750504
+        ],
+        "psl": [
+          99888.5,
+          102337.078125
+        ],
+        "sfcWind": [
+          0.22218795120716095,
+          18.075824737548828
+        ]
+      },
+      "cells": 576,
+      "seconds": 1434.6594735829858,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 100,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "c6cb448aa8fcdad3f98ae913a20ae08d0e6bf820a09c9170b63da29d892b767c",
+      "rain_and_init_seconds": 507.30177704105154,
+      "temperature_seconds": 862.9963549169479,
+      "auxiliary_ranges": {
+        "huss": [
+          0.001481291837990284,
+          0.02592039667069912
+        ],
+        "psl": [
+          99438.53125,
+          102220.03125
+        ],
+        "sfcWind": [
+          0.26883161067962646,
+          18.809555053710938
+        ]
+      },
+      "cells": 576,
+      "seconds": 1388.4240741250105,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 102,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "5c62f094a4b9baa84ddb04583226ee6240ae257e38f7dc15947adb2b9ee007c6",
+      "rain_and_init_seconds": 504.05601533298614,
+      "temperature_seconds": 825.092205916997,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0011739644687622786,
+          0.025754636153578758
+        ],
+        "psl": [
+          98795.984375,
+          102363.7109375
+        ],
+        "sfcWind": [
+          0.2476225644350052,
+          20.069942474365234
+        ]
+      },
+      "cells": 576,
+      "seconds": 1347.2960731249768,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 104,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "fdba9899362f658f10450960aa0feda414267d1d95d6b2511caaa9b69f455e0f",
+      "rain_and_init_seconds": 489.222627250012,
+      "temperature_seconds": 823.7492033340386,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0010387508664280176,
+          0.026066062971949577
+        ],
+        "psl": [
+          98248.3984375,
+          102286.2578125
+        ],
+        "sfcWind": [
+          0.291742205619812,
+          21.912675857543945
+        ]
+      },
+      "cells": 576,
+      "seconds": 1330.0908452090225,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 106,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "6503b824e759782ff66e5bcad50813b1c127895c7b98c8dba7db944de4d0b063",
+      "rain_and_init_seconds": 470.42054550000466,
+      "temperature_seconds": 846.7964253329556,
+      "auxiliary_ranges": {
+        "huss": [
+          0.000927625922486186,
+          0.026791466400027275
+        ],
+        "psl": [
+          98171.2265625,
+          102390.6328125
+        ],
+        "sfcWind": [
+          0.2880716323852539,
+          23.090085983276367
+        ]
+      },
+      "cells": 576,
+      "seconds": 1335.0795773330028,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 108,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "5a2339e2309659b23973460d38e2007e863c352ac5678afa7de42613803a4aea",
+      "rain_and_init_seconds": 455.90122204099316,
+      "temperature_seconds": 844.2023933749879,
+      "auxiliary_ranges": {
+        "huss": [
+          0.000745850324165076,
+          0.028844963759183884
+        ],
+        "psl": [
+          97851.375,
+          102418.6328125
+        ],
+        "sfcWind": [
+          0.32669544219970703,
+          23.767990112304688
+        ]
+      },
+      "cells": 576,
+      "seconds": 1316.5800255829818,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 110,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "db25a1a44ccef87dd8af7358f14a9822772137afb5d40343789f8d4c076da7d0",
+      "rain_and_init_seconds": 471.00370349996956,
+      "temperature_seconds": 846.973543250002,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0006694407784380019,
+          0.02961372770369053
+        ],
+        "psl": [
+          97919.5546875,
+          102698.234375
+        ],
+        "sfcWind": [
+          0.34657105803489685,
+          23.557506561279297
+        ]
+      },
+      "cells": 576,
+      "seconds": 1335.9149937079637,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 112,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "653fe8690f38201cbb4200a0ef6275125bb97b48f3f9f0b895d9b7700386704c",
+      "rain_and_init_seconds": 479.7508524580044,
+      "temperature_seconds": 852.9973506249953,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0007773637189529836,
+          0.030396070331335068
+        ],
+        "psl": [
+          97267.9296875,
+          103077.8125
+        ],
+        "sfcWind": [
+          0.26916784048080444,
+          24.81433868408203
+        ]
+      },
+      "cells": 576,
+      "seconds": 1349.9417107910267,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 114,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "9028b7aa21d4a5638c9b43368b7e582100f004a93ec64a29152b7562b7ec61e3",
+      "rain_and_init_seconds": 469.04425933299353,
+      "temperature_seconds": 841.5159427089966,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0008475700160488486,
+          0.03115379437804222
+        ],
+        "psl": [
+          96812.1875,
+          103478.0390625
+        ],
+        "sfcWind": [
+          0.33938685059547424,
+          24.665786743164062
+        ]
+      },
+      "cells": 576,
+      "seconds": 1328.8738717919914,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 116,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "38dd7105695236ffbc4fd0e06f2dc0fc770ba83c894836c8494e1ef71e9cd472",
+      "rain_and_init_seconds": 482.2993654580205,
+      "temperature_seconds": 822.8654362090165,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0007156465435400605,
+          0.031495269387960434
+        ],
+        "psl": [
+          96840.0625,
+          104037.828125
+        ],
+        "sfcWind": [
+          0.40461257100105286,
+          25.069923400878906
+        ]
+      },
+      "cells": 576,
+      "seconds": 1323.5135151250288,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 118,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "df07638be518978bec41e93126553c5486c5ada31a159af56970d13f92fddb4a",
+      "rain_and_init_seconds": 534.5708955419832,
+      "temperature_seconds": 791.2071344160358,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0006831174832768738,
+          0.031356215476989746
+        ],
+        "psl": [
+          96635.7734375,
+          104084.5859375
+        ],
+        "sfcWind": [
+          0.35683971643447876,
+          26.202665328979492
+        ]
+      },
+      "cells": 576,
+      "seconds": 1342.4488204169902,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 120,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "1e4777f2bd62e25bb3272871af5ced6a962ab7a36b2eaa249afc24eb9705e71d",
+      "rain_and_init_seconds": 531.9050956250285,
+      "temperature_seconds": 795.2423938749707,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0005664748605340719,
+          0.03224623575806618
+        ],
+        "psl": [
+          96925.96875,
+          104214.9453125
+        ],
+        "sfcWind": [
+          0.3644552528858185,
+          26.82488441467285
+        ]
+      },
+      "cells": 576,
+      "seconds": 1343.729067999986,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 122,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "b2ba72e78aebe02cd3492038f29bdc26df0634eaa12a7b857b038513f9d203f3",
+      "rain_and_init_seconds": 528.0492627909989,
+      "temperature_seconds": 808.650465624989,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0004779069859068841,
+          0.03255908191204071
+        ],
+        "psl": [
+          96949.390625,
+          104641.5
+        ],
+        "sfcWind": [
+          0.39565765857696533,
+          24.641359329223633
+        ]
+      },
+      "cells": 576,
+      "seconds": 1353.5897035830421,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 124,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "e0a981c08110289a8a98326e518c010ae6ecf57aa7e39395c39e35d8f5bfb875",
+      "rain_and_init_seconds": 523.1895612499793,
+      "temperature_seconds": 890.0181595000322,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00038544050767086446,
+          0.03237556293606758
+        ],
+        "psl": [
+          97119.8359375,
+          105072.53125
+        ],
+        "sfcWind": [
+          0.34658151865005493,
+          26.48164176940918
+        ]
+      },
+      "cells": 576,
+      "seconds": 1428.7373375419993,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 126,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "997ae86e7f3725c574135d9d9508c4db81d7123c282cac523a0f7ad5ca60608e",
+      "rain_and_init_seconds": 540.4125535000348,
+      "temperature_seconds": 933.3164694999577,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00014620856381952763,
+          0.03237047791481018
+        ],
+        "psl": [
+          96882.7421875,
+          105134.0859375
+        ],
+        "sfcWind": [
+          0.3450413644313812,
+          25.869359970092773
+        ]
+      },
+      "cells": 576,
+      "seconds": 1491.7959216250456,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 128,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "cc20deeac1716d147cd709ae31e6232be00f1365dcba8536e855c4580ec6a7f7",
+      "rain_and_init_seconds": 540.2184287920245,
+      "temperature_seconds": 926.0738947080099,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0001414810831192881,
+          0.02896915003657341
+        ],
+        "psl": [
+          96994.3671875,
+          105265.7734375
+        ],
+        "sfcWind": [
+          0.19955360889434814,
+          26.86733055114746
+        ]
+      },
+      "cells": 576,
+      "seconds": 1483.9197842919966,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 130,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "f54278a32433205bbe95d04bdd5074b6c06bac3f64803cd77bab57201ecc7d1b",
+      "rain_and_init_seconds": 419.22241666703485,
+      "temperature_seconds": 836.8768324999837,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00010272814688505605,
+          0.02867536060512066
+        ],
+        "psl": [
+          97170.1640625,
+          105582.3515625
+        ],
+        "sfcWind": [
+          0.2806495726108551,
+          26.65723419189453
+        ]
+      },
+      "cells": 576,
+      "seconds": 1272.4733896250254,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 132,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "9d98d6ccc410fa136e3b3b9259c8c34a7e73d44f3c5161e35ce7e8e83c9ee095",
+      "rain_and_init_seconds": 539.4624538749922,
+      "temperature_seconds": 940.7727102499921,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00011862438259413466,
+          0.02911527454853058
+        ],
+        "psl": [
+          96764.3515625,
+          106095.765625
+        ],
+        "sfcWind": [
+          0.3072335422039032,
+          26.979856491088867
+        ]
+      },
+      "cells": 576,
+      "seconds": 1498.001897250011,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 134,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "1d269651057844b72794d9290f7ebc287a114c7b0d7d4033dd86d4c6732c7fea",
+      "rain_and_init_seconds": 566.6569460830069,
+      "temperature_seconds": 946.9307202919736,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00012699344370048493,
+          0.029326405376195908
+        ],
+        "psl": [
+          96038.4921875,
+          106354.2890625
+        ],
+        "sfcWind": [
+          0.35437944531440735,
+          28.826614379882812
+        ]
+      },
+      "cells": 576,
+      "seconds": 1533.4408792909817,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 136,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "7f6aac13453c9056781f3a65cef78e90315ad6b8d60124d612226e2c2a666768",
+      "rain_and_init_seconds": 552.4045675420202,
+      "temperature_seconds": 917.2715055000153,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00013275652599986643,
+          0.029882490634918213
+        ],
+        "psl": [
+          95359.5,
+          106337.03125
+        ],
+        "sfcWind": [
+          0.28666871786117554,
+          27.9794921875
+        ]
+      },
+      "cells": 576,
+      "seconds": 1487.5257973330445,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 138,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "b1030a6659c7b4c3704ae92d667ad874085a4bc8c0fec6cb017242eb30f82305",
+      "rain_and_init_seconds": 563.704133167048,
+      "temperature_seconds": 903.5896121659898,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00013537894119508564,
+          0.026985246688127518
+        ],
+        "psl": [
+          94355.1875,
+          106376.7421875
+        ],
+        "sfcWind": [
+          0.2812829613685608,
+          27.793676376342773
+        ]
+      },
+      "cells": 576,
+      "seconds": 1484.4417883750284,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 140,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "3e9eb191808b685ed06f6d5d282ca8a27874663729ddbfc2f7b53c0006d3fb0b",
+      "rain_and_init_seconds": 569.8235105419881,
+      "temperature_seconds": 904.5335387910018,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00011892439215444028,
+          0.02673248201608658
+        ],
+        "psl": [
+          93813.4765625,
+          106677.03125
+        ],
+        "sfcWind": [
+          0.19354799389839172,
+          27.98365020751953
+        ]
+      },
+      "cells": 576,
+      "seconds": 1491.9790431670262,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 142,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "20f7c808fb3fc88e828f42ea25fc5253f9e65d8d8e5a3e0f8e421a2bf4172952",
+      "rain_and_init_seconds": 578.0117138339556,
+      "temperature_seconds": 910.6433684999938,
+      "auxiliary_ranges": {
+        "huss": [
+          0.0001051467697834596,
+          0.026800237596035004
+        ],
+        "psl": [
+          92912.5546875,
+          106781.796875
+        ],
+        "sfcWind": [
+          0.14199198782444,
+          30.061710357666016
+        ]
+      },
+      "cells": 576,
+      "seconds": 1510.0819841249613,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 144,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "080455e336c9406b7c90e8477bfbc4c86f25e78b84acfbab1ca5d83cee1a97ae",
+      "rain_and_init_seconds": 565.5313079159823,
+      "temperature_seconds": 957.1039602090023,
+      "auxiliary_ranges": {
+        "huss": [
+          9.162505739368498e-05,
+          0.02634296752512455
+        ],
+        "psl": [
+          92411.4609375,
+          106856.828125
+        ],
+        "sfcWind": [
+          0.16785982251167297,
+          28.896406173706055
+        ]
+      },
+      "cells": 576,
+      "seconds": 1540.1509688749793,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 146,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "01c2925c3284d142be453d3032e4b49fe6df598178d5fbb162033ef5322bd387",
+      "rain_and_init_seconds": 531.0714789159829,
+      "temperature_seconds": 956.550773792027,
+      "auxiliary_ranges": {
+        "huss": [
+          7.770137017359957e-05,
+          0.02531694434583187
+        ],
+        "psl": [
+          92731.3359375,
+          106876.59375
+        ],
+        "sfcWind": [
+          0.17757394909858704,
+          28.928579330444336
+        ]
+      },
+      "cells": 576,
+      "seconds": 1508.4775816659676,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 148,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "34fd615f7acf14c2bdffcd0cbeba3fa3cbf8cc7bd5d48e69df3f5c006909b226",
+      "rain_and_init_seconds": 555.5309158330201,
+      "temperature_seconds": 964.0010716670076,
+      "auxiliary_ranges": {
+        "huss": [
+          5.990382487652823e-05,
+          0.02515576407313347
+        ],
+        "psl": [
+          92391.9296875,
+          106857.625
+        ],
+        "sfcWind": [
+          0.14993947744369507,
+          29.368698120117188
+        ]
+      },
+      "cells": 576,
+      "seconds": 1538.5984165000264,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 150,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "55dc7f8bcd16b48c2163cfd216dbab26404f0c4091c6d3e093b92f22a6d65d24",
+      "rain_and_init_seconds": 542.4780827499926,
+      "temperature_seconds": 953.2740285419859,
+      "auxiliary_ranges": {
+        "huss": [
+          6.377966201398522e-05,
+          0.025015059858560562
+        ],
+        "psl": [
+          92047.765625,
+          106991.9296875
+        ],
+        "sfcWind": [
+          0.17444485425949097,
+          29.376480102539062
+        ]
+      },
+      "cells": 576,
+      "seconds": 1512.7095662079519,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 152,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "fdc14e0f6f0184180bd7f3df26e23d8aa904615d364ef2cdb51ae1af9f066960",
+      "rain_and_init_seconds": 554.6164094579872,
+      "temperature_seconds": 976.4485893750098,
+      "auxiliary_ranges": {
+        "huss": [
+          4.7073968744371086e-05,
+          0.023949746042490005
+        ],
+        "psl": [
+          91714.7734375,
+          106871.53125
+        ],
+        "sfcWind": [
+          0.14237427711486816,
+          28.882448196411133
+        ]
+      },
+      "cells": 576,
+      "seconds": 1550.2544624159927,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 154,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "8a1c3dcf6d988bcc63e7c13a69998f9f0c0f05ea16cedaa611238baffd3ecc52",
+      "rain_and_init_seconds": 561.4170264999848,
+      "temperature_seconds": 946.6215191250085,
+      "auxiliary_ranges": {
+        "huss": [
+          3.559191827662289e-05,
+          0.02159806340932846
+        ],
+        "psl": [
+          92356.0703125,
+          107087.2109375
+        ],
+        "sfcWind": [
+          0.16287867724895477,
+          29.127103805541992
+        ]
+      },
+      "cells": 576,
+      "seconds": 1525.484578249976,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 156,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "9fef4c227fb9126a514daddd6135e0db1e7a23d31570136e1456fcc09ec31326",
+      "rain_and_init_seconds": 621.8610943749663,
+      "temperature_seconds": 922.645970542042,
+      "auxiliary_ranges": {
+        "huss": [
+          2.8254333301447332e-05,
+          0.021063024178147316
+        ],
+        "psl": [
+          92780.421875,
+          107146.984375
+        ],
+        "sfcWind": [
+          0.20184649527072906,
+          29.750856399536133
+        ]
+      },
+      "cells": 576,
+      "seconds": 1564.3327980840113,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 158,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "53a101aa4c0d9fc1933da807c3fbc05c43135b2a66dedd6c85c7c89df0ab7c70",
+      "rain_and_init_seconds": 617.362906208029,
+      "temperature_seconds": 913.6610804999946,
+      "auxiliary_ranges": {
+        "huss": [
+          2.179265720769763e-05,
+          0.021850470453500748
+        ],
+        "psl": [
+          92408.796875,
+          107162.75
+        ],
+        "sfcWind": [
+          0.1898082196712494,
+          30.626375198364258
+        ]
+      },
+      "cells": 576,
+      "seconds": 1547.3900769579923,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 160,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "e175b3c91f7b6af9dce5c967a3249b1602c0a1fddaf7750f64455622ed17deda",
+      "rain_and_init_seconds": 610.6647943339776,
+      "temperature_seconds": 908.262497165997,
+      "auxiliary_ranges": {
+        "huss": [
+          1.662194154050667e-05,
+          0.021830489858984947
+        ],
+        "psl": [
+          92531.1484375,
+          107083.203125
+        ],
+        "sfcWind": [
+          0.2059081494808197,
+          28.792253494262695
+        ]
+      },
+      "cells": 576,
+      "seconds": 1535.9967791250092,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 162,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "04fde9378bac9b9fcc4b9e3c8cfc142eecd624727c5a64fb354fbe52b310cc15",
+      "rain_and_init_seconds": 654.8812589580193,
+      "temperature_seconds": 999.6208756669657,
+      "auxiliary_ranges": {
+        "huss": [
+          1.2084586160199251e-05,
+          0.021653223782777786
+        ],
+        "psl": [
+          93183.4921875,
+          106961.609375
+        ],
+        "sfcWind": [
+          0.15423616766929626,
+          31.438356399536133
+        ]
+      },
+      "cells": 576,
+      "seconds": 1672.7719184170128,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 164,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "4809d046c3cd9e7a3dd788fedd33d975d62cfa376e05944c3b21aa7e6af33f8c",
+      "rain_and_init_seconds": 653.1719576669857,
+      "temperature_seconds": 1021.6407773329993,
+      "auxiliary_ranges": {
+        "huss": [
+          7.524238299083663e-06,
+          0.02206047996878624
+        ],
+        "psl": [
+          93416.2421875,
+          106935.0703125
+        ],
+        "sfcWind": [
+          0.11046958714723587,
+          32.35966491699219
+        ]
+      },
+      "cells": 576,
+      "seconds": 1692.6987111669732,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 166,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "d82f6a4fcf2696a1a10a5ed70c8d8b8f8d0d3914e45c15005289301f611328e3",
+      "rain_and_init_seconds": 658.4166632079869,
+      "temperature_seconds": 1041.029410459043,
+      "auxiliary_ranges": {
+        "huss": [
+          5.6195835895778146e-06,
+          0.023093799129128456
+        ],
+        "psl": [
+          92468.046875,
+          106927.140625
+        ],
+        "sfcWind": [
+          0.1291501522064209,
+          34.6962776184082
+        ]
+      },
+      "cells": 576,
+      "seconds": 1719.1254666250315,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 168,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "48de98f55af1ae5e250d3203996b7a6bf5fa054cfd38cfe484d10123a40bcad0",
+      "rain_and_init_seconds": 631.6024974169559,
+      "temperature_seconds": 1033.3140358329983,
+      "auxiliary_ranges": {
+        "huss": [
+          5.270020665193442e-06,
+          0.021657174453139305
+        ],
+        "psl": [
+          92414.8671875,
+          106808.984375
+        ],
+        "sfcWind": [
+          0.16133823990821838,
+          33.055442810058594
+        ]
+      },
+      "cells": 576,
+      "seconds": 1682.4859303749981,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 170,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "cd75cae392981078dc826e517bf541369bfe1d7a68ac780cfe2514c9780c3c36",
+      "rain_and_init_seconds": 629.9746315410011,
+      "temperature_seconds": 1024.409969750035,
+      "auxiliary_ranges": {
+        "huss": [
+          1.0190135071752593e-05,
+          0.021268798038363457
+        ],
+        "psl": [
+          93127.9140625,
+          106830.3671875
+        ],
+        "sfcWind": [
+          0.13723988831043243,
+          32.62454605102539
+        ]
+      },
+      "cells": 576,
+      "seconds": 1673.8852840830223,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 172,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "5dfde42e00b6d7df961ac0045db60773cc9999cb6e5e4a5271e78c22312eef0f",
+      "rain_and_init_seconds": 617.2527966669877,
+      "temperature_seconds": 1024.3430634579854,
+      "auxiliary_ranges": {
+        "huss": [
+          9.478069841861725e-06,
+          0.02111141011118889
+        ],
+        "psl": [
+          94032.3359375,
+          107077.3046875
+        ],
+        "sfcWind": [
+          0.1387823075056076,
+          33.868995666503906
+        ]
+      },
+      "cells": 576,
+      "seconds": 1661.3048116249847,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 174,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "8a9d978464eddf4b2ccef030e1e6c63cf5021b80b836fe913162d98a836dc30a",
+      "rain_and_init_seconds": 610.8280578330159,
+      "temperature_seconds": 1004.9371672919951,
+      "auxiliary_ranges": {
+        "huss": [
+          1.1551971510925796e-05,
+          0.019404921680688858
+        ],
+        "psl": [
+          93705.984375,
+          107188.1875
+        ],
+        "sfcWind": [
+          0.10167466104030609,
+          31.379526138305664
+        ]
+      },
+      "cells": 576,
+      "seconds": 1635.686429333,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 176,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "965965bdf06a177df007a2363eccc84de33f2272f45866382b636c41d17304e4",
+      "rain_and_init_seconds": 623.022734624974,
+      "temperature_seconds": 1008.116694958997,
+      "auxiliary_ranges": {
+        "huss": [
+          1.140930635301629e-05,
+          0.018214944750070572
+        ],
+        "psl": [
+          93663.5,
+          107165.2109375
+        ],
+        "sfcWind": [
+          0.10500507801771164,
+          28.20161247253418
+        ]
+      },
+      "cells": 576,
+      "seconds": 1650.0606951249647,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 178,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "f9d9f33c71ab15198cf19fb9349186364d432f220f733f99ac716f7407e96991",
+      "rain_and_init_seconds": 612.5479396670125,
+      "temperature_seconds": 972.6387594160042,
+      "auxiliary_ranges": {
+        "huss": [
+          1.1181925401615445e-05,
+          0.00866441335529089
+        ],
+        "psl": [
+          93858.8125,
+          107074.3828125
+        ],
+        "sfcWind": [
+          0.1083911582827568,
+          27.657920837402344
+        ]
+      },
+      "cells": 576,
+      "seconds": 1606.6888369580265,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 180,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "8f04b1ca455edbcb2ecbad41b8a23813bbb953796a3c9a792c7fcca336db812a",
+      "rain_and_init_seconds": 581.5967582499725,
+      "temperature_seconds": 920.8262607920333,
+      "auxiliary_ranges": {
+        "huss": [
+          1.1346047358529177e-05,
+          0.007086708676069975
+        ],
+        "psl": [
+          94644.4609375,
+          107111.703125
+        ],
+        "sfcWind": [
+          0.10070660710334778,
+          26.288623809814453
+        ]
+      },
+      "cells": 576,
+      "seconds": 1523.160531417001,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 182,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "a798df72a5734586d29da3a772ec508a789aa0fc04294295f3efd2407670350d",
+      "rain_and_init_seconds": 580.1428550000419,
+      "temperature_seconds": 908.42667729198,
+      "auxiliary_ranges": {
+        "huss": [
+          1.1852784155053087e-05,
+          0.00691235763952136
+        ],
+        "psl": [
+          94906.109375,
+          107178.625
+        ],
+        "sfcWind": [
+          0.12005774676799774,
+          25.920400619506836
+        ]
+      },
+      "cells": 576,
+      "seconds": 1507.3408144590212,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 184,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "9bdff9ee057caaa5f22a83e7e0ffbc23f0f31c7184882b2fb9ece638577372bb",
+      "rain_and_init_seconds": 565.2536227080273,
+      "temperature_seconds": 969.465611541993,
+      "auxiliary_ranges": {
+        "huss": [
+          1.5709010767750442e-05,
+          0.006963926833122969
+        ],
+        "psl": [
+          94809.75,
+          107128.8984375
+        ],
+        "sfcWind": [
+          0.09630239754915237,
+          25.84221076965332
+        ]
+      },
+      "cells": 576,
+      "seconds": 1550.4948799160193,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 186,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "1b445d580a66ffeea906a4d925fb958892039d666ff876fe81e54aeb6b8fe99d",
+      "rain_and_init_seconds": 560.6458708340069,
+      "temperature_seconds": 962.0706164999865,
+      "auxiliary_ranges": {
+        "huss": [
+          2.2069802071200684e-05,
+          0.00687628798186779
+        ],
+        "psl": [
+          94382.390625,
+          107095.53125
+        ],
+        "sfcWind": [
+          0.10666079074144363,
+          22.952497482299805
+        ]
+      },
+      "cells": 576,
+      "seconds": 1541.2075818339945,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 188,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "552c009d9d6e06e91e0818e627849b7291343ec7ae3d62dc34aa9ca3abe832fa",
+      "rain_and_init_seconds": 484.6510462499573,
+      "temperature_seconds": 662.2902410000097,
+      "auxiliary_ranges": {
+        "huss": [
+          2.5750428903847933e-05,
+          0.006522580981254578
+        ],
+        "psl": [
+          94329.2578125,
+          106883.359375
+        ],
+        "sfcWind": [
+          0.1275310516357422,
+          20.082433700561523
+        ]
+      },
+      "cells": 576,
+      "seconds": 1161.4383272079867,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp245",
+      "row": 190,
+      "members": 96,
+      "config": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+      "sha256": "a865215552a9dfbd276dc29b6b38667d9e67f9a72e1ac1c3c568eb5d9e5f0cdf",
+      "rain_and_init_seconds": 466.65923470898997,
+      "temperature_seconds": 692.0431025410071,
+      "auxiliary_ranges": {
+        "huss": [
+          2.703662721614819e-05,
+          0.005772770382463932
+        ],
+        "psl": [
+          94738.3828125,
+          106532.7421875
+        ],
+        "sfcWind": [
+          0.11998084932565689,
+          19.538467407226562
+        ]
+      },
+      "cells": 576,
+      "seconds": 1177.2087212500046,
+      "official_daily_indices": true
+    }
+  ],
+  "paired/ssp126/64": [
+    {
+      "case": "ssp126",
+      "row": 0,
+      "members": 64,
+      "config": "167d4dca63134e01ed6391eeb9a5042f8413d522b358677e394b722ddc57b4c0",
+      "sha256": "b9e5aa74346252c4ecb01c317d841e3c89946661c5129435383ad565fecfbe59",
+      "rain_and_init_seconds": 228.83009045897052,
+      "temperature_seconds": 313.13888754101936,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 542.0321087089833,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 6,
+      "members": 64,
+      "config": "167d4dca63134e01ed6391eeb9a5042f8413d522b358677e394b722ddc57b4c0",
+      "sha256": "6c11633155c526836ce2e5c12b74134f900a7f76fc2f9be96f442538d4b9146b",
+      "rain_and_init_seconds": 291.7223483749549,
+      "temperature_seconds": 355.63109445903683,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 647.4191520839813,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 12,
+      "members": 64,
+      "config": "167d4dca63134e01ed6391eeb9a5042f8413d522b358677e394b722ddc57b4c0",
+      "sha256": "c4c146766baa536ed6e1b97c061463791416d5c2d7ce1c92d1750065ae1f1436",
+      "rain_and_init_seconds": 309.567935250001,
+      "temperature_seconds": 366.52291454095393,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 676.1388781249989,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 18,
+      "members": 64,
+      "config": "167d4dca63134e01ed6391eeb9a5042f8413d522b358677e394b722ddc57b4c0",
+      "sha256": "da2639e1fa3b9c6dab53ddd67ea6d7b8679321cac7843c8795d5619a9bbcaa29",
+      "rain_and_init_seconds": 243.57547500001965,
+      "temperature_seconds": 344.5640550419921,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 588.2344858750002,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 24,
+      "members": 64,
+      "config": "167d4dca63134e01ed6391eeb9a5042f8413d522b358677e394b722ddc57b4c0",
+      "sha256": "c242d55d75d2608e88c3be1742c489dc8cd8aeeabe25d0a97eac6c8d72b698c8",
+      "rain_and_init_seconds": 254.208260082989,
+      "temperature_seconds": 294.7827881249832,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 549.0351137079997,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 30,
+      "members": 64,
+      "config": "167d4dca63134e01ed6391eeb9a5042f8413d522b358677e394b722ddc57b4c0",
+      "sha256": "32899f21b9f814ed9a0310e5acd38b0eca7d81869b6fd0c7d8a2fe1dce860940",
+      "rain_and_init_seconds": 309.1092571670306,
+      "temperature_seconds": 452.3153418749571,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 761.519279250002,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 36,
+      "members": 64,
+      "config": "167d4dca63134e01ed6391eeb9a5042f8413d522b358677e394b722ddc57b4c0",
+      "sha256": "4c17f15167fddb071a32c444cdf568779da4a5befd38cfe4b98d62016d505b3a",
+      "rain_and_init_seconds": 359.8104315830278,
+      "temperature_seconds": 509.7283177499776,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 869.7518920829752,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 42,
+      "members": 64,
+      "config": "167d4dca63134e01ed6391eeb9a5042f8413d522b358677e394b722ddc57b4c0",
+      "sha256": "74aa85f252e7f7c9b90e7878a78cd01f9597b5bd196d39308d9aeec8405e4525",
+      "rain_and_init_seconds": 337.3856007080176,
+      "temperature_seconds": 442.3668126669945,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 779.8675079999957,
+      "official_daily_indices": true
+    }
+  ],
+  "paired/ssp126/96": [
+    {
+      "case": "ssp126",
+      "row": 0,
+      "members": 96,
+      "config": "271bef4d538874313b956b2ef7d47e6aee09294167e7ccaf01d9ff825e2b7999",
+      "sha256": "0ef140c6bb859a8017c32dfbe0e81fcd1189430aa54a731b1d95cd42a988b963",
+      "rain_and_init_seconds": 395.47231229097815,
+      "temperature_seconds": 485.0835734999855,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 880.6327945410158,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 6,
+      "members": 96,
+      "config": "271bef4d538874313b956b2ef7d47e6aee09294167e7ccaf01d9ff825e2b7999",
+      "sha256": "b03296a111f26bf2d53a1ef2370885749b16017c346346a85b3cf174b0cbac5a",
+      "rain_and_init_seconds": 392.99556762498105,
+      "temperature_seconds": 533.9121949580149,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 927.052038875001,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 12,
+      "members": 96,
+      "config": "271bef4d538874313b956b2ef7d47e6aee09294167e7ccaf01d9ff825e2b7999",
+      "sha256": "94320f6fd89000ef17e16fa5b094570f109090e6b334f0e41c4790e02ac7842f",
+      "rain_and_init_seconds": 367.7684045420028,
+      "temperature_seconds": 441.5345238749869,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 809.3472087500268,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 18,
+      "members": 96,
+      "config": "271bef4d538874313b956b2ef7d47e6aee09294167e7ccaf01d9ff825e2b7999",
+      "sha256": "990ff6cf9093b281367cd01a3b7314bbcfaea0c54c7abe48704589b82123b606",
+      "rain_and_init_seconds": 329.66548229201,
+      "temperature_seconds": 563.9137217079988,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 893.7074949170346,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 24,
+      "members": 96,
+      "config": "271bef4d538874313b956b2ef7d47e6aee09294167e7ccaf01d9ff825e2b7999",
+      "sha256": "8ca759220c4d2a2b789ab84a44238eb1b403f65497c3867e1dc145fd1ae3668e",
+      "rain_and_init_seconds": 321.4641989590018,
+      "temperature_seconds": 581.3113011249807,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 902.8403527089977,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 30,
+      "members": 96,
+      "config": "271bef4d538874313b956b2ef7d47e6aee09294167e7ccaf01d9ff825e2b7999",
+      "sha256": "6a77557e2966e5a2e7d428ec75152c444ca514a7c37644d0b5706b672c35c4d4",
+      "rain_and_init_seconds": 472.7020942080417,
+      "temperature_seconds": 677.3588189169532,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1150.1959033330204,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 36,
+      "members": 96,
+      "config": "271bef4d538874313b956b2ef7d47e6aee09294167e7ccaf01d9ff825e2b7999",
+      "sha256": "77893829b357f5fb7761b964eea42d09fcc1ce6cd39154beffe65c63eedb8caa",
+      "rain_and_init_seconds": 552.2668245410314,
+      "temperature_seconds": 699.0870197089971,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1251.4008897080203,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp126",
+      "row": 42,
+      "members": 96,
+      "config": "271bef4d538874313b956b2ef7d47e6aee09294167e7ccaf01d9ff825e2b7999",
+      "sha256": "3c0db6f014ec05328e71339a5f63f0df3ac560c303c983848d5c391b85b2ba45",
+      "rain_and_init_seconds": 534.1803811250138,
+      "temperature_seconds": 649.9996322920197,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1184.4305828330107,
+      "official_daily_indices": true
+    }
+  ],
+  "paired/ssp370/64": [
+    {
+      "case": "ssp370",
+      "row": 0,
+      "members": 64,
+      "config": "22dde2930a6dce0baba3d9bb27443c83a4a2cc5d0d4cbbb902509c6e69d9100f",
+      "sha256": "60de7d74decabd085a26bc8964c22bad79bb5725093455fd97dd844dde967e5d",
+      "rain_and_init_seconds": 290.0165683749947,
+      "temperature_seconds": 423.87068016600097,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 714.0136869580019,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 6,
+      "members": 64,
+      "config": "22dde2930a6dce0baba3d9bb27443c83a4a2cc5d0d4cbbb902509c6e69d9100f",
+      "sha256": "4969cecfd003993aa99caa508511f76e9b497aee3ac4385891ce4928487d27fb",
+      "rain_and_init_seconds": 276.64683666604105,
+      "temperature_seconds": 447.51458108396037,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 724.2083255830221,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 12,
+      "members": 64,
+      "config": "22dde2930a6dce0baba3d9bb27443c83a4a2cc5d0d4cbbb902509c6e69d9100f",
+      "sha256": "360db8b87320ffecde426ef5a5a2f25c514622eaafd7d719052206d8397da32d",
+      "rain_and_init_seconds": 253.62215504201595,
+      "temperature_seconds": 350.0386531659751,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 603.7046105830232,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 18,
+      "members": 64,
+      "config": "22dde2930a6dce0baba3d9bb27443c83a4a2cc5d0d4cbbb902509c6e69d9100f",
+      "sha256": "3eb7cd2f42d2c4fb2906a6d36a53958f7ca080fa8bd1e3079dcdcf117606f1d5",
+      "rain_and_init_seconds": 245.66171770798974,
+      "temperature_seconds": 394.5305476670037,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 640.3669457499636,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 24,
+      "members": 64,
+      "config": "22dde2930a6dce0baba3d9bb27443c83a4a2cc5d0d4cbbb902509c6e69d9100f",
+      "sha256": "6c8351147d5eb4b26d0e49eca1762e5b3e97eff603ff84a189f16289e5ef3232",
+      "rain_and_init_seconds": 230.89901179098524,
+      "temperature_seconds": 378.58593079197453,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 609.5623976249481,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 30,
+      "members": 64,
+      "config": "22dde2930a6dce0baba3d9bb27443c83a4a2cc5d0d4cbbb902509c6e69d9100f",
+      "sha256": "c4f9ab1edeced229026ddd984271d996438e0d41fc4c7e53c134ac4707fc0961",
+      "rain_and_init_seconds": 344.12643837498035,
+      "temperature_seconds": 515.6368520830292,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 859.8313664160087,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 36,
+      "members": 64,
+      "config": "22dde2930a6dce0baba3d9bb27443c83a4a2cc5d0d4cbbb902509c6e69d9100f",
+      "sha256": "723e94a2311b72b0dba7d582b1af55a57c5c629eba4e69d7f792f942b37d4a28",
+      "rain_and_init_seconds": 391.73704537499,
+      "temperature_seconds": 581.0768597910064,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 972.8877531249891,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 42,
+      "members": 64,
+      "config": "22dde2930a6dce0baba3d9bb27443c83a4a2cc5d0d4cbbb902509c6e69d9100f",
+      "sha256": "c53b4af34b23632f3eb2e6dedc053554ce31902ea88e29b4d3d6ff8a6e14e8ed",
+      "rain_and_init_seconds": 374.34967500000494,
+      "temperature_seconds": 494.8562972500222,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 869.3190920830239,
+      "official_daily_indices": true
+    }
+  ],
+  "paired/ssp370/96": [
+    {
+      "case": "ssp370",
+      "row": 0,
+      "members": 96,
+      "config": "fbf843cbd3ba8434a8d3fd29140423e5aa9ed4b9b49ee6d65ab667041740ad32",
+      "sha256": "2daf7e64e35b56caf850d72a4ac26cdb1de310233cda8b99ecf2705f6a6cdeca",
+      "rain_and_init_seconds": 387.34878724999726,
+      "temperature_seconds": 537.266659792047,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 924.6647679590387,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 6,
+      "members": 96,
+      "config": "fbf843cbd3ba8434a8d3fd29140423e5aa9ed4b9b49ee6d65ab667041740ad32",
+      "sha256": "f53927f6d605b73f6f1895fac13db778d4fb09a00d51b1b495f90597898b81d9",
+      "rain_and_init_seconds": 414.0364030000055,
+      "temperature_seconds": 600.1152265410055,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1014.2868227080326,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 12,
+      "members": 96,
+      "config": "fbf843cbd3ba8434a8d3fd29140423e5aa9ed4b9b49ee6d65ab667041740ad32",
+      "sha256": "37dd49b3e444fc6e7a780ad89f11957e147d1cdc8bfcb136792d952458bde1d5",
+      "rain_and_init_seconds": 337.9921556659974,
+      "temperature_seconds": 492.79336862498894,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 830.8288342499873,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 18,
+      "members": 96,
+      "config": "fbf843cbd3ba8434a8d3fd29140423e5aa9ed4b9b49ee6d65ab667041740ad32",
+      "sha256": "efad5b0b8a87e219724fed89015bf1b8d746d671f89ca77306774f042a5d06bd",
+      "rain_and_init_seconds": 332.7619003330474,
+      "temperature_seconds": 630.781589457998,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 963.6860822910094,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 24,
+      "members": 96,
+      "config": "fbf843cbd3ba8434a8d3fd29140423e5aa9ed4b9b49ee6d65ab667041740ad32",
+      "sha256": "3e1381ae6701d11b38d7d24dd83962e2c63ba1186485bf3a7bb7fdb7434c7432",
+      "rain_and_init_seconds": 310.0302958340035,
+      "temperature_seconds": 690.6395724579925,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1000.7377419589902,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 30,
+      "members": 96,
+      "config": "fbf843cbd3ba8434a8d3fd29140423e5aa9ed4b9b49ee6d65ab667041740ad32",
+      "sha256": "37926ee11196457cd2d50a732d48f87ee2e83436971ec89cc0735994b9434497",
+      "rain_and_init_seconds": 461.6154605830088,
+      "temperature_seconds": 868.5174800420064,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1330.4550571669824,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 36,
+      "members": 96,
+      "config": "fbf843cbd3ba8434a8d3fd29140423e5aa9ed4b9b49ee6d65ab667041740ad32",
+      "sha256": "b903942c6223087a6f827f67b14b1bf07ec97bcaf5f1af545f2016ead7a524f0",
+      "rain_and_init_seconds": 591.107898916991,
+      "temperature_seconds": 739.874472416006,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1331.0651274999836,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp370",
+      "row": 42,
+      "members": 96,
+      "config": "fbf843cbd3ba8434a8d3fd29140423e5aa9ed4b9b49ee6d65ab667041740ad32",
+      "sha256": "d439fb99b3c228b913039855dbad0db0f20b6bdf1abafccc0ab17bf0f3492bdf",
+      "rain_and_init_seconds": 519.4340544580482,
+      "temperature_seconds": 754.0774135419633,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1273.5910430410295,
+      "official_daily_indices": true
+    }
+  ],
+  "paired/ssp585/64": [
+    {
+      "case": "ssp585",
+      "row": 0,
+      "members": 64,
+      "config": "bf36bfae088a190025d9f4f49443cae2ad1e644c86b24bb2b1a376def7a01818",
+      "sha256": "7cc99e0dfa2b564bbd080ef9911418ca275632401e1f0e38f945da8ca1f5b35a",
+      "rain_and_init_seconds": 298.27672591700684,
+      "temperature_seconds": 380.8823704579845,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 679.2232912090258,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 6,
+      "members": 64,
+      "config": "bf36bfae088a190025d9f4f49443cae2ad1e644c86b24bb2b1a376def7a01818",
+      "sha256": "f1b8b9276c4be22aebb341dc47e18298c18c2261e4913e5d57cf9dc274e0efa3",
+      "rain_and_init_seconds": 311.1248344160267,
+      "temperature_seconds": 388.552610499959,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 699.7223591660149,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 12,
+      "members": 64,
+      "config": "bf36bfae088a190025d9f4f49443cae2ad1e644c86b24bb2b1a376def7a01818",
+      "sha256": "1a37f8a652f9c24709cefa561c40dcd5f826589edc2fe726dbfe32cfe8d74625",
+      "rain_and_init_seconds": 241.0746286670328,
+      "temperature_seconds": 323.2932950829854,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 564.4076884590322,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 18,
+      "members": 64,
+      "config": "bf36bfae088a190025d9f4f49443cae2ad1e644c86b24bb2b1a376def7a01818",
+      "sha256": "d06f5726ec6c489da18a75ac9e0cac566da80fcb3c747cc20f38f78b149a2c0e",
+      "rain_and_init_seconds": 242.61413970799185,
+      "temperature_seconds": 368.6919642089633,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 611.3754330829834,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 24,
+      "members": 64,
+      "config": "bf36bfae088a190025d9f4f49443cae2ad1e644c86b24bb2b1a376def7a01818",
+      "sha256": "8d03f4df1b0f94482eb8ea29c2e8468e51e22d8e16fb6c176c3180b28c773372",
+      "rain_and_init_seconds": 226.48459537496092,
+      "temperature_seconds": 450.6214908330003,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 677.1932162909652,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 30,
+      "members": 64,
+      "config": "bf36bfae088a190025d9f4f49443cae2ad1e644c86b24bb2b1a376def7a01818",
+      "sha256": "311e17392c6d197461325d74fda00460bab3fe835dd3f12a52c5c018df9e571d",
+      "rain_and_init_seconds": 310.67001654201886,
+      "temperature_seconds": 500.98786420800025,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 811.8603374169907,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 36,
+      "members": 64,
+      "config": "bf36bfae088a190025d9f4f49443cae2ad1e644c86b24bb2b1a376def7a01818",
+      "sha256": "fae152ed2d8cc0be18c1c4eefd18a532a0fefe3719bf1dd3e5ac14bbc353da6d",
+      "rain_and_init_seconds": 447.9013999159797,
+      "temperature_seconds": 474.9691145840334,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 922.958972375025,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 42,
+      "members": 64,
+      "config": "bf36bfae088a190025d9f4f49443cae2ad1e644c86b24bb2b1a376def7a01818",
+      "sha256": "c34139a4e763b570809705ca5eff10d7c8214a1f6c2abfba72d17d10ba153ad2",
+      "rain_and_init_seconds": 381.33254391601076,
+      "temperature_seconds": 466.69590029196115,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 848.080342583009,
+      "official_daily_indices": true
+    }
+  ],
+  "paired/ssp585/96": [
+    {
+      "case": "ssp585",
+      "row": 0,
+      "members": 96,
+      "config": "280cc31cbe8eb3248177fb50e5f160a41d065d939532edbca585a840b633cf3e",
+      "sha256": "f9e55f0db9a7c87bc7fb9b96dbce1d580957a2b3866d8417d8a4d2bb1efbd7a6",
+      "rain_and_init_seconds": 385.86595424998086,
+      "temperature_seconds": 529.1973256249912,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 915.1347780419746,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 6,
+      "members": 96,
+      "config": "280cc31cbe8eb3248177fb50e5f160a41d065d939532edbca585a840b633cf3e",
+      "sha256": "e021e5a8b684e20dad514a5c33cbacaf1b1b5e96939309c2f6fbd5f8170d0c65",
+      "rain_and_init_seconds": 424.12799437501235,
+      "temperature_seconds": 500.7374102919712,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 924.9063646249706,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 12,
+      "members": 96,
+      "config": "280cc31cbe8eb3248177fb50e5f160a41d065d939532edbca585a840b633cf3e",
+      "sha256": "0d5163a51b895d1cff5347f80b303740080ddc8efe95f4f08d9391b2b9aa36ee",
+      "rain_and_init_seconds": 351.2981144580408,
+      "temperature_seconds": 477.45627608400537,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 828.7892903330503,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 18,
+      "members": 96,
+      "config": "280cc31cbe8eb3248177fb50e5f160a41d065d939532edbca585a840b633cf3e",
+      "sha256": "2e2a0c5cdda147597e257f5a8c052459bc0e31498e5b87356dd60b7d86514b5f",
+      "rain_and_init_seconds": 329.88762004202,
+      "temperature_seconds": 584.9723760000197,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 914.9777465420193,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 24,
+      "members": 96,
+      "config": "280cc31cbe8eb3248177fb50e5f160a41d065d939532edbca585a840b633cf3e",
+      "sha256": "6d5375847502a5cced2512881f8d08e3ea8f90cfc4d107a46034d3e6a9d0a693",
+      "rain_and_init_seconds": 436.81575962505303,
+      "temperature_seconds": 652.6013805829571,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1089.503611083026,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 30,
+      "members": 96,
+      "config": "280cc31cbe8eb3248177fb50e5f160a41d065d939532edbca585a840b633cf3e",
+      "sha256": "afabe6a3d2cad2ef7fa36c52fd2e36fccc260556af660c26c70d4a84064730e8",
+      "rain_and_init_seconds": 547.1524094580091,
+      "temperature_seconds": 771.4701925839763,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1318.6698653750354,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 36,
+      "members": 96,
+      "config": "280cc31cbe8eb3248177fb50e5f160a41d065d939532edbca585a840b633cf3e",
+      "sha256": "3d2675514865d49110e8a241aae08c35d2b873176b0b851ccc51b1ad9d03e462",
+      "rain_and_init_seconds": 502.70886966603575,
+      "temperature_seconds": 695.6314407089958,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1198.4143490000279,
+      "official_daily_indices": true
+    },
+    {
+      "case": "ssp585",
+      "row": 42,
+      "members": 96,
+      "config": "280cc31cbe8eb3248177fb50e5f160a41d065d939532edbca585a840b633cf3e",
+      "sha256": "c76d625187177b5ae9cfc50b11829d10f4b6c9e730fdefc5e4a64f5666863faf",
+      "rain_and_init_seconds": 470.170917209005,
+      "temperature_seconds": 687.1089279160369,
+      "auxiliary_ranges": {},
+      "cells": 432,
+      "seconds": 1157.4044627500116,
+      "official_daily_indices": true
+    }
+  ],
+  "replay/ssp245/64": [
+    {
+      "case": "ssp245",
+      "row": 130,
+      "members": 64,
+      "config": "5258907beed45533c6090f4a9e8d683dd480e20154e19ee48aa4b49d96a1b521",
+      "sha256": "e52fd36dbd5597a505e70bddc7472c7c2e099e93cb17239366e06321c5948793",
+      "rain_and_init_seconds": 290.32459708303213,
+      "temperature_seconds": 522.5301335419645,
+      "auxiliary_ranges": {
+        "huss": [
+          0.00010272814688505605,
+          0.02867536060512066
+        ],
+        "psl": [
+          97170.1640625,
+          105582.3515625
+        ],
+        "sfcWind": [
+          0.2806495726108551,
+          26.65723419189453
+        ]
+      },
+      "cells": 576,
+      "seconds": 827.0558310000342,
+      "official_daily_indices": true
+    }
+  ]
+}

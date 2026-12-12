@@ -1,0 +1,89 @@
+{
+  "rows": 4755456,
+  "columns": [
+    "row_id",
+    "TXx",
+    "TNn",
+    "SU",
+    "TR",
+    "FD",
+    "ID",
+    "WSDI",
+    "CSDI",
+    "GSL",
+    "Rx5day",
+    "CDD",
+    "CWD",
+    "R95p",
+    "R10mm",
+    "SDII"
+  ],
+  "finite": true,
+  "ordered_row_ids": true,
+  "coordinate_sample_rows": 12,
+  "size_bytes": 21368915,
+  "sha256": "bb2c28e420c9f6c701769a071c6199dce1d496e285fdeee2bfd901c5e95d4dc6",
+  "seconds": 0.8078267500386573,
+  "target_summary": {
+    "TXx": {
+      "min": 240.28402709960938,
+      "max": 311.79559326171875
+    },
+    "TNn": {
+      "min": 233.6707763671875,
+      "max": 302.3796691894531
+    },
+    "SU": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "TR": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "FD": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "ID": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "WSDI": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "CSDI": {
+      "min": 0.0,
+      "max": 306.0
+    },
+    "GSL": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "Rx5day": {
+      "min": 0.18328528106212616,
+      "max": 49.39805603027344
+    },
+    "CDD": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "CWD": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "R95p": {
+      "min": 0.0,
+      "max": 1506.8565673828125
+    },
+    "R10mm": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "SDII": {
+      "min": 0.0,
+      "max": 9.450982062371223
+    }
+  }
+}

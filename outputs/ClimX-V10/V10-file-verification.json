@@ -1,0 +1,116 @@
+{
+  "filename": "submission_climx_native_v10.parquet",
+  "bytes": 153804475,
+  "sha256": "db29769a143fe81f07348206151953812237bb6da03667419e6b8d183557f149",
+  "rows": 4755456,
+  "index_columns": [
+    "TXx",
+    "TNn",
+    "SU",
+    "TR",
+    "FD",
+    "ID",
+    "WSDI",
+    "CSDI",
+    "GSL",
+    "Rx5day",
+    "CDD",
+    "CWD",
+    "R95p",
+    "R10mm",
+    "SDII"
+  ],
+  "r10mm_nonzero_rows": 4528788,
+  "ranges": {
+    "TXx": {
+      "min": 246.2113037109375,
+      "max": 326.1982421875
+    },
+    "TNn": {
+      "min": 200.0350799560547,
+      "max": 301.20556640625
+    },
+    "SU": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "TR": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "FD": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "ID": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "WSDI": {
+      "min": 0.0,
+      "max": 364.796875
+    },
+    "CSDI": {
+      "min": 0.0,
+      "max": 65.25
+    },
+    "GSL": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "Rx5day": {
+      "min": 1.7400193214416504,
+      "max": 532.9779052734375
+    },
+    "CDD": {
+      "min": 2.453125,
+      "max": 360.078125
+    },
+    "CWD": {
+      "min": 0.140625,
+      "max": 218.875
+    },
+    "R95p": {
+      "min": 5.910254955291748,
+      "max": 1470.1533203125
+    },
+    "R10mm": {
+      "min": 0.0,
+      "max": 254.296875
+    },
+    "SDII": {
+      "min": 0.1630403697490692,
+      "max": 23.577682495117188
+    }
+  },
+  "elapsed_seconds": 0.571293583001534,
+  "members": 64,
+  "candidate": "initialized-region",
+  "changed_rows_from_v8": {
+    "TXx": 31245,
+    "TNn": 29917,
+    "SU": 15041,
+    "TR": 12118,
+    "FD": 11913,
+    "ID": 13785,
+    "WSDI": 54540,
+    "CSDI": 39537,
+    "GSL": 7195,
+    "Rx5day": 37577,
+    "CDD": 45189,
+    "CWD": 31558,
+    "R95p": 55296,
+    "R10mm": 42487,
+    "SDII": 55082
+  },
+  "prior_v8_sha256": "c8933880c47f11c43c734a3dd7c03003a2c692fe929d960a7ebbb0f3a50cce32",
+  "validation_sha256": "ffbda1e0eebe099a5c7ce10ce171873312f8f7d7bdfc8354195044802f2312a1",
+  "exact_independent_parquet_rows": 49536,
+  "elapsed_native_seconds": 1199.3722042090012,
+  "sources": {
+    "run_native_v10.py": "c7613d3ea5e9cefe7d05c493d7e934e9e3779a93f82a37b6a03a3e73c4b03f76",
+    "initial_baseline.py": "04437a88b5af94de8362506e43d2393a91df64294e989423f608dbf0f9a8040a",
+    "start_state.py": "032d7c42efbe3f22411da660378ff7d995ccd614d471edcaedd6a4a6166e56d2",
+    "region_initialization.py": "d0418ce3b4895852a0b23b75b28b816106cdf21da4c6e8cf5b52d54649b23872"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "official_daily_coarsening_exact": {
+    "fields": [
+      "tas",
+      "tasmin",
+      "tasmax",
+      "pr",
+      "huss",
+      "psl",
+      "sfcWind"
+    ],
+    "days_sampled": 6
+  },
+  "v2_official_index_equivalence": {
+    "years": 86,
+    "indices": 15,
+    "coordinates": 9,
+    "exact": true,
+    "realizations": 1,
+    "daily_sample_ranges_native_units": {
+      "tas": [
+        233.2529754638672,
+        308.42291259765625
+      ],
+      "tasmin": [
+        231.96249389648438,
+        305.0526123046875
+      ],
+      "tasmax": [
+        235.5671844482422,
+        314.1399841308594
+      ],
+      "pr": [
+        0.0,
+        0.001424879184924066
+      ],
+      "huss": [
+        9.395444067195058e-05,
+        0.024362049996852875
+      ],
+      "psl": [
+        95208.4609375,
+        105439.0390625
+      ],
+      "sfcWind": [
+        0.5508193969726562,
+        25.381040573120117
+      ]
+    }
+  }
+}

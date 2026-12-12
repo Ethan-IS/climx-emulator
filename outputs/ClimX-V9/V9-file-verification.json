@@ -1,0 +1,121 @@
+{
+  "filename": "submission_climx_native_v9.parquet",
+  "bytes": 153771687,
+  "sha256": "d7570c001a112dff6b7dc1ef413621c316941561a316c13502008c6014b84941",
+  "rows": 4755456,
+  "index_columns": [
+    "TXx",
+    "TNn",
+    "SU",
+    "TR",
+    "FD",
+    "ID",
+    "WSDI",
+    "CSDI",
+    "GSL",
+    "Rx5day",
+    "CDD",
+    "CWD",
+    "R95p",
+    "R10mm",
+    "SDII"
+  ],
+  "r10mm_nonzero_rows": 4527999,
+  "ranges": {
+    "TXx": {
+      "min": 247.146728515625,
+      "max": 326.1982421875
+    },
+    "TNn": {
+      "min": 200.0350799560547,
+      "max": 301.20556640625
+    },
+    "SU": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "TR": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "FD": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "ID": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "WSDI": {
+      "min": 0.0,
+      "max": 364.796875
+    },
+    "CSDI": {
+      "min": 0.0,
+      "max": 65.25
+    },
+    "GSL": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "Rx5day": {
+      "min": 1.751240849494934,
+      "max": 541.1124877929688
+    },
+    "CDD": {
+      "min": 2.421875,
+      "max": 360.078125
+    },
+    "CWD": {
+      "min": 0.140625,
+      "max": 220.75
+    },
+    "R95p": {
+      "min": 6.041308403015137,
+      "max": 1481.5086669921875
+    },
+    "R10mm": {
+      "min": 0.0,
+      "max": 253.1875
+    },
+    "SDII": {
+      "min": 0.1622941642999649,
+      "max": 23.66399383544922
+    }
+  },
+  "elapsed_seconds": 0.46524775000034424,
+  "members": 64,
+  "changed_rows": {
+    "TXx": 0,
+    "TNn": 0,
+    "SU": 0,
+    "TR": 0,
+    "FD": 0,
+    "ID": 0,
+    "WSDI": 0,
+    "CSDI": 0,
+    "GSL": 0,
+    "Rx5day": 4755390,
+    "CDD": 3369259,
+    "CWD": 3124267,
+    "R95p": 4755411,
+    "R10mm": 3722328,
+    "SDII": 4755397
+  },
+  "selected": "aerosol-supported",
+  "sources": {
+    "improvement-v9/reference_v9.py": "71e06fffa5520b0f4e88f06f3bb3cc0411ab8b0a35efbd2b3254d9d9d4b8e862",
+    "improvement-v9/prepare_aerosols.py": "382f7e7192863c229a0efd58ee65ccf45135ad7b4703ad8aa0ba74854a7f21ac",
+    "improvement-v9/rain_aerosol.py": "2e7fabb8915fb8d13df8e54f177a75ce3e92529b3dde011b6f3da3d26655002c",
+    "improvement-v9/run_v9.py": "232f9574c995262d2c15f5e80f409c0b1747597f034d714997c2f17b8ef25a0d",
+    "improvement-v9/rain_margins.py": "64a38a7d0424c296077e36b87af7cd60c3abf37c366695976aff47a366cd6caf"
+  },
+  "v8_sha256": "c8933880c47f11c43c734a3dd7c03003a2c692fe929d960a7ebbb0f3a50cce32",
+  "joint_daily_replay": {
+    "grid_locations": 576,
+    "years": 86,
+    "indices": 15,
+    "parquet_rows": 49536,
+    "max_abs_error": 0.0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "v18_replay": {
+    "rows": 27090,
+    "changed": {
+      "TXx": 0,
+      "TNn": 0,
+      "SU": 0,
+      "TR": 0,
+      "FD": 0,
+      "ID": 0,
+      "WSDI": 0,
+      "CSDI": 0,
+      "GSL": 0,
+      "Rx5day": 3532,
+      "CDD": 0,
+      "CWD": 0,
+      "R95p": 0,
+      "R10mm": 0,
+      "SDII": 0
+    },
+    "first_year": {
+      "TXx": 0,
+      "TNn": 0,
+      "SU": 0,
+      "TR": 0,
+      "FD": 0,
+      "ID": 0,
+      "WSDI": 0,
+      "CSDI": 0,
+      "GSL": 0,
+      "Rx5day": 0,
+      "CDD": 0,
+      "CWD": 0,
+      "R95p": 0,
+      "R10mm": 0,
+      "SDII": 0
+    },
+    "max_absolute": {
+      "TXx": 0.0,
+      "TNn": 0.0,
+      "SU": 0.0,
+      "TR": 0.0,
+      "FD": 0.0,
+      "ID": 0.0,
+      "WSDI": 0.0,
+      "CSDI": 0.0,
+      "GSL": 0.0,
+      "Rx5day": 1.52587890625e-05,
+      "CDD": 0.0,
+      "CWD": 0.0,
+      "R95p": 0.0,
+      "R10mm": 0.0,
+      "SDII": 0.0
+    },
+    "max_relative": {
+      "TXx": 0.0,
+      "TNn": 0.0,
+      "SU": 0.0,
+      "TR": 0.0,
+      "FD": 0.0,
+      "ID": 0.0,
+      "WSDI": 0.0,
+      "CSDI": 0.0,
+      "GSL": 0.0,
+      "Rx5day": 1.303599446648107e-07,
+      "CDD": 0.0,
+      "CWD": 0.0,
+      "R95p": 0.0,
+      "R10mm": 0.0,
+      "SDII": 0.0
+    }
+  },
+  "native_tile": 130,
+  "partitions": [
+    85,
+    11
+  ],
+  "official_replay_equal": true
+}

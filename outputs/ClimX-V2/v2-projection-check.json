@@ -1,0 +1,45 @@
+{
+  "fields": [
+    "tas",
+    "tasmin",
+    "tasmax",
+    "pr",
+    "huss",
+    "psl",
+    "sfcWind"
+  ],
+  "native_points": 432,
+  "realizations": 2,
+  "days": 7305,
+  "exact": true,
+  "profile": {
+    "tas": {
+      "one_window_seconds": 0.06580654205754399,
+      "730_day_windows_seconds": 0.04034629208035767
+    },
+    "tasmin": {
+      "one_window_seconds": 0.07713287498336285,
+      "730_day_windows_seconds": 0.043324457947164774
+    },
+    "tasmax": {
+      "one_window_seconds": 0.12915195792447776,
+      "730_day_windows_seconds": 0.05178808304481208
+    },
+    "pr": {
+      "one_window_seconds": 0.05822562496177852,
+      "730_day_windows_seconds": 0.055009208037517965
+    },
+    "huss": {
+      "one_window_seconds": 0.03675354109145701,
+      "730_day_windows_seconds": 0.03049520798958838
+    },
+    "psl": {
+      "one_window_seconds": 0.012167416978627443,
+      "730_day_windows_seconds": 0.01366362499538809
+    },
+    "sfcWind": {
+      "one_window_seconds": 0.033175457967445254,
+      "730_day_windows_seconds": 0.02403437497559935
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# The V19 receipts reference byte-for-byte SHA-256 digests.
+*.py text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.md text eol=lf

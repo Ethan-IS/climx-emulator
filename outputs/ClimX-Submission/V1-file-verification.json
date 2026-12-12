@@ -1,0 +1,91 @@
+{
+  "filename": "submission_climx_native_analog.parquet",
+  "bytes": 131550075,
+  "sha256": "663818db09cadd704b9ef8496f666b725de2fbc43e9dff6d514ed224968e5705",
+  "rows": 4755456,
+  "index_columns": [
+    "TXx",
+    "TNn",
+    "SU",
+    "TR",
+    "FD",
+    "ID",
+    "WSDI",
+    "CSDI",
+    "GSL",
+    "Rx5day",
+    "CDD",
+    "CWD",
+    "R95p",
+    "R10mm",
+    "SDII"
+  ],
+  "r10mm_nonzero_rows": 4430342,
+  "ranges": {
+    "TXx": {
+      "min": 246.23385620117188,
+      "max": 325.1656494140625
+    },
+    "TNn": {
+      "min": 199.6431884765625,
+      "max": 301.1320495605469
+    },
+    "SU": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "TR": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "FD": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "ID": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "WSDI": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "CSDI": {
+      "min": 0.0,
+      "max": 41.5
+    },
+    "GSL": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "Rx5day": {
+      "min": 1.4908969402313232,
+      "max": 602.70458984375
+    },
+    "CDD": {
+      "min": 2.4166667461395264,
+      "max": 365.0
+    },
+    "CWD": {
+      "min": 0.0,
+      "max": 207.5
+    },
+    "R95p": {
+      "min": 3.7236499786376953,
+      "max": 1565.20947265625
+    },
+    "R10mm": {
+      "min": 0.0,
+      "max": 239.0833282470703
+    },
+    "SDII": {
+      "min": 0.0,
+      "max": 23.279626846313477
+    }
+  },
+  "elapsed_seconds": 0.27760504197794944,
+  "independent_coordinate_checks": 12,
+  "native_wall_seconds": 1315.6950000000002,
+  "dataset_revision": "262ab0501be8808e909e768e489926356f6639e8",
+  "upstream_commit": "142de0941414cf4b113dd44d2187b46aa53b5ae2"
+}

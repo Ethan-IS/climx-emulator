@@ -1,0 +1,80 @@
+{
+  "success": true,
+  "elapsed_seconds": 1381.6318799169967,
+  "through_export_seconds": 1378.5993797499686,
+  "recorded_local_at": "2026-12-02T02:18:32.029164+09:00",
+  "cells": [
+    {
+      "cell": 1,
+      "stage": "kernel setup",
+      "seconds": 8.675489249988459,
+      "status": "ok"
+    },
+    {
+      "cell": 3,
+      "stage": "logging setup",
+      "seconds": 0.019520665984600782,
+      "status": "ok"
+    },
+    {
+      "cell": 5,
+      "stage": "data configuration",
+      "seconds": 3.648863624955993,
+      "status": "ok"
+    },
+    {
+      "cell": 6,
+      "stage": "local data check",
+      "seconds": 0.016424542001914233,
+      "status": "ok"
+    },
+    {
+      "cell": 7,
+      "stage": "open lite data",
+      "seconds": 1.0152923749992624,
+      "status": "ok"
+    },
+    {
+      "cell": 8,
+      "stage": "train preprocessing",
+      "seconds": 52.30561866698554,
+      "status": "ok"
+    },
+    {
+      "cell": 10,
+      "stage": "initialize network",
+      "seconds": 15.309155458002351,
+      "status": "ok"
+    },
+    {
+      "cell": 11,
+      "stage": "fit NN and save checkpoint",
+      "seconds": 1243.355695458944,
+      "status": "ok"
+    },
+    {
+      "cell": 13,
+      "stage": "test preprocessing, prediction and indices",
+      "seconds": 34.09303991601337,
+      "status": "ok"
+    },
+    {
+      "cell": 14,
+      "stage": "upscale indices and write Parquet",
+      "seconds": 17.3965677919914,
+      "status": "ok"
+    },
+    {
+      "cell": 16,
+      "stage": "optional diagnostics",
+      "seconds": 0.029609124991111457,
+      "status": "ok"
+    },
+    {
+      "cell": 17,
+      "stage": "read back and validate Parquet",
+      "seconds": 0.1814207080169581,
+      "status": "ok"
+    }
+  ]
+}

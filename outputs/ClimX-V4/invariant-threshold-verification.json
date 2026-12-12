@@ -1,0 +1,9 @@
+{
+  "values_checked": {
+    "pr": 40002,
+    "tasmin": 40002,
+    "tasmax": 40002
+  },
+  "rank_preserving": true,
+  "unchanged_crossings": true
+}

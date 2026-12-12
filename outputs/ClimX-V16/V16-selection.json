@@ -1,0 +1,35 @@
+{
+  "selected": "gradual-warming-transition",
+  "comparison": {
+    "warming-transition": {
+      "mean_nNSE_gain": {
+        "2015-2100": 0.00027668787255560645,
+        "2015-2099": 0.00028658500845763976
+      },
+      "early_ssp126_nNSE_gain": 0.0015803349043145946,
+      "stronger_folds_preserved": true,
+      "summer_and_ice_days_preserved": true,
+      "eligible": true
+    },
+    "gradual-warming-transition": {
+      "mean_nNSE_gain": {
+        "2015-2100": 0.0002901962902936567,
+        "2015-2099": 0.0003018676818632605
+      },
+      "early_ssp126_nNSE_gain": 0.001633835590660715,
+      "stronger_folds_preserved": true,
+      "summer_and_ice_days_preserved": true,
+      "eligible": true
+    },
+    "percentile-protected-transition": {
+      "mean_nNSE_gain": {
+        "2015-2100": 0.0002759885632924476,
+        "2015-2099": 0.0002858240639069329
+      },
+      "early_ssp126_nNSE_gain": 0.00157038120163289,
+      "stronger_folds_preserved": true,
+      "summer_and_ice_days_preserved": true,
+      "eligible": true
+    }
+  }
+}

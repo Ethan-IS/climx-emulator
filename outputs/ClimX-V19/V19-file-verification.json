@@ -1,0 +1,821 @@
+{
+  "filename": "submission_climx_native_v19.parquet",
+  "bytes": 158962141,
+  "sha256": "162fd790bf086e05e28addb96eafc365b7078b247d816681697c96c035f7648e",
+  "rows": 4755456,
+  "index_columns": [
+    "TXx",
+    "TNn",
+    "SU",
+    "TR",
+    "FD",
+    "ID",
+    "WSDI",
+    "CSDI",
+    "GSL",
+    "Rx5day",
+    "CDD",
+    "CWD",
+    "R95p",
+    "R10mm",
+    "SDII"
+  ],
+  "r10mm_nonzero_rows": 4540685,
+  "ranges": {
+    "TXx": {
+      "min": 246.0858917236328,
+      "max": 326.18890380859375
+    },
+    "TNn": {
+      "min": 200.08685302734375,
+      "max": 301.20794677734375
+    },
+    "SU": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "TR": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "FD": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "ID": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "WSDI": {
+      "min": 0.0625,
+      "max": 364.8125
+    },
+    "CSDI": {
+      "min": 0.0,
+      "max": 76.61458587646484
+    },
+    "GSL": {
+      "min": 0.0,
+      "max": 365.0
+    },
+    "Rx5day": {
+      "min": 1.7126600742340088,
+      "max": 516.2186889648438
+    },
+    "CDD": {
+      "min": 2.3333332538604736,
+      "max": 358.2395935058594
+    },
+    "CWD": {
+      "min": 0.125,
+      "max": 207.2708282470703
+    },
+    "R95p": {
+      "min": 5.87152099609375,
+      "max": 1456.397216796875
+    },
+    "R10mm": {
+      "min": 0.0,
+      "max": 253.9479217529297
+    },
+    "SDII": {
+      "min": 0.12364570051431656,
+      "max": 23.716144561767578
+    }
+  },
+  "elapsed_seconds": 0.45110670797294006,
+  "target": "ssp245",
+  "members": 96,
+  "donors": {
+    "ssp126": 24,
+    "ssp370": 38,
+    "ssp585": 34
+  },
+  "train": [
+    "ssp126",
+    "ssp370",
+    "ssp585"
+  ],
+  "daily_variables": [
+    "tas",
+    "tasmin",
+    "tasmax",
+    "pr",
+    "huss",
+    "psl",
+    "sfcWind"
+  ],
+  "comparison_nNSE": {
+    "2015-2100": 0.0006451097855605936,
+    "2015-2099": 0.0009478881978290254,
+    "2016-2100": 0.0006480077359402106,
+    "2016-2099": 0.0009589559616933344,
+    "2016-2057": 0.0012077118951261078,
+    "2058-2099": 0.0007802406999952577
+  },
+  "paired_validation_sha256": "d06a8bc0e7a3929d183b37f88c2a8f7f8036856b8d9230e3a8c209245f57380f",
+  "native_config_sha256": "b5d0ba324a28ab7c43b88f037fd714e3cf530426e2ece508e4fca741fd8f7015",
+  "v18_sha256": "5ec227c622f6f7a278ec86b8edd5b916ed1bef2dfd5d9d176d54d5d432265353",
+  "replay": {
+    "v18_replay": {
+      "rows": 27090,
+      "changed": {
+        "TXx": 0,
+        "TNn": 0,
+        "SU": 0,
+        "TR": 0,
+        "FD": 0,
+        "ID": 0,
+        "WSDI": 0,
+        "CSDI": 0,
+        "GSL": 0,
+        "Rx5day": 3532,
+        "CDD": 0,
+        "CWD": 0,
+        "R95p": 0,
+        "R10mm": 0,
+        "SDII": 0
+      },
+      "first_year": {
+        "TXx": 0,
+        "TNn": 0,
+        "SU": 0,
+        "TR": 0,
+        "FD": 0,
+        "ID": 0,
+        "WSDI": 0,
+        "CSDI": 0,
+        "GSL": 0,
+        "Rx5day": 0,
+        "CDD": 0,
+        "CWD": 0,
+        "R95p": 0,
+        "R10mm": 0,
+        "SDII": 0
+      },
+      "max_absolute": {
+        "TXx": 0.0,
+        "TNn": 0.0,
+        "SU": 0.0,
+        "TR": 0.0,
+        "FD": 0.0,
+        "ID": 0.0,
+        "WSDI": 0.0,
+        "CSDI": 0.0,
+        "GSL": 0.0,
+        "Rx5day": 1.52587890625e-05,
+        "CDD": 0.0,
+        "CWD": 0.0,
+        "R95p": 0.0,
+        "R10mm": 0.0,
+        "SDII": 0.0
+      },
+      "max_relative": {
+        "TXx": 0.0,
+        "TNn": 0.0,
+        "SU": 0.0,
+        "TR": 0.0,
+        "FD": 0.0,
+        "ID": 0.0,
+        "WSDI": 0.0,
+        "CSDI": 0.0,
+        "GSL": 0.0,
+        "Rx5day": 1.303599446648107e-07,
+        "CDD": 0.0,
+        "CWD": 0.0,
+        "R95p": 0.0,
+        "R10mm": 0.0,
+        "SDII": 0.0
+      }
+    },
+    "native_tile": 130,
+    "partitions": [
+      85,
+      11
+    ],
+    "official_replay_equal": true
+  },
+  "numerical_recheck": {
+    "rows": 4755456,
+    "changed": {
+      "TXx": 0,
+      "TNn": 0,
+      "SU": 0,
+      "TR": 0,
+      "FD": 0,
+      "ID": 0,
+      "WSDI": 0,
+      "CSDI": 0,
+      "GSL": 0,
+      "Rx5day": 0,
+      "CDD": 0,
+      "CWD": 0,
+      "R95p": 0,
+      "R10mm": 0,
+      "SDII": 0
+    },
+    "first_year": {
+      "TXx": 0,
+      "TNn": 0,
+      "SU": 0,
+      "TR": 0,
+      "FD": 0,
+      "ID": 0,
+      "WSDI": 0,
+      "CSDI": 0,
+      "GSL": 0,
+      "Rx5day": 0,
+      "CDD": 0,
+      "CWD": 0,
+      "R95p": 0,
+      "R10mm": 0,
+      "SDII": 0
+    },
+    "max_absolute": {
+      "TXx": 0.0,
+      "TNn": 0.0,
+      "SU": 0.0,
+      "TR": 0.0,
+      "FD": 0.0,
+      "ID": 0.0,
+      "WSDI": 0.0,
+      "CSDI": 0.0,
+      "GSL": 0.0,
+      "Rx5day": 0.0,
+      "CDD": 0.0,
+      "CWD": 0.0,
+      "R95p": 0.0,
+      "R10mm": 0.0,
+      "SDII": 0.0
+    },
+    "max_relative": {
+      "TXx": 0.0,
+      "TNn": 0.0,
+      "SU": 0.0,
+      "TR": 0.0,
+      "FD": 0.0,
+      "ID": 0.0,
+      "WSDI": 0.0,
+      "CSDI": 0.0,
+      "GSL": 0.0,
+      "Rx5day": 0.0,
+      "CDD": 0.0,
+      "CWD": 0.0,
+      "R95p": 0.0,
+      "R10mm": 0.0,
+      "SDII": 0.0
+    }
+  },
+  "forcing_support": 0.9999776482582092,
+  "data_revision": "262ab0501be8808e909e768e489926356f6639e8",
+  "model_sources": {
+    "improvement/annual_partitions.py": "51a0af64d451061cd65007e7f48811bf1e732c07a955fb31599c3dfe0c8adaff",
+    "improvement/climx_analog.py": "7f07a0c569ed76bf864bcf92c72276d04c402f5c0a34c5f73ce788bf063a3042",
+    "improvement/climx_native.py": "4d8cf22aa17078a1b7f26a57640f9a8136f4ddf9cfdce597f9a646a0abf4d5e2",
+    "improvement/verify_parquet.py": "4100d31ac4f9b55917390d7eed847f844f385a94f1b080bffcadd09931b414d8",
+    "improvement-next/temperature_events.py": "7a15dda339b986739b7af1eb3aa70c701e77f7c8b1e7db078cda2bea4b8e3528",
+    "improvement-next/thermal_balance.py": "369167da2addbd3874d572b4da95e315575d39468c3f7825b79d12dbbf44c5f0",
+    "improvement-v10/compare_v10.py": "b459a907f6e68311e832fbc02fdaf43222f67087b175c873e421be47ee04fded",
+    "improvement-v10/initial_baseline.py": "04437a88b5af94de8362506e43d2393a91df64294e989423f608dbf0f9a8040a",
+    "improvement-v10/joint_temperature.py": "b0d0626d16f06a7a69f9d7fcffec9386ef319e500255c391b6725c6e56ed7ee1",
+    "improvement-v10/region_initialization.py": "d0418ce3b4895852a0b23b75b28b816106cdf21da4c6e8cf5b52d54649b23872",
+    "improvement-v10/run_initialized_region.py": "2854bb712b63bcd3a7f67c219a5724c94965587eee958ac263fd1c6082137671",
+    "improvement-v10/run_native_v10.py": "c7613d3ea5e9cefe7d05c493d7e934e9e3779a93f82a37b6a03a3e73c4b03f76",
+    "improvement-v10/run_temperature.py": "d7226512c1f871376d4a02816e1a937655a83ef9b23de637269af1ba2e875de7",
+    "improvement-v10/start_state.py": "032d7c42efbe3f22411da660378ff7d995ccd614d471edcaedd6a4a6166e56d2",
+    "improvement-v11/bias-model/regional_temperature.py": "36ef49ee0a8c16465e12184203e9ed00b3e5f3b19b5a6fc82aa16dbd5a256e04",
+    "improvement-v11/bias-model/run_v11.py": "abdc3adb5a94e61810d18bd6a5701c3d9ba7cb0202477d8ef01f26fc6499fc1f",
+    "improvement-v11/bias-model/weather_statistics.py": "0fe2dd56f0d44483383ba272bf5ce42baf7f59be1ca7b1e639556d3547f5fdb6",
+    "improvement-v11/followup/recent_rain.py": "ea8d16371a22d1386eeb61918b2c052dc23e23f883049675fa3c92531ecc3fd4",
+    "improvement-v11/seasonal_response.py": "0e81ccc80e665a39cf521c35cd4ce6a61a0a59c7ab67623c71414e76dc63fbab",
+    "improvement-v12/rain_inputs.py": "0def0f421f052c37e653c82cdbb4cbccfa472f82b5aae3ee17e29e8f96f25ffa",
+    "improvement-v12/seasonal_rain.py": "b684407f48af910789dc863e81a763bb630a3dcd97795205170e7a50b36594f1",
+    "improvement-v13/night_cold_archive.py": "64ffd87e129b377968a8c04bd2e77291637977cefd31aa5c7bd0f12dd3082713",
+    "improvement-v13/night_cold_fit.py": "34184ec83aebd1f091b05ef4a554a04eda96326bcb7d6a5fe6cd365a14fc5c2d",
+    "improvement-v13/night_replay.py": "78b409e60c73aada4f8eda6363582a800f6e4707103a08023c80edc7a25f9450",
+    "improvement-v13/night_targets.py": "6dd2d09b364046d735612702cc0dcbc16cd43a8bedf3ed060f010d7aa72ba620",
+    "improvement-v13/quantile_weather.py": "529d69cbb5c70261252fa02517391ac68581c17d9cd14431889c38d817cf87e8",
+    "improvement-v13/run_night_v13.py": "97920abd67ed6cbcea6eb6f66fda4a0474f0def9f1a4f3400595c4e4c1b59397",
+    "improvement-v13/run_quantile.py": "85fc5a8fa6e432d543832dd905aa52970e649232a1a691a0b724076dbf09f334",
+    "improvement-v13/weather_quantiles.py": "985d7ccb94773e5adcff7f77b754a85adcc4ff4f5d718b4a1234c6962d1a37b3",
+    "improvement-v14/night_regimes.py": "15b81c07953d7c04e05afa2bc60136015cd3a607b313f3461b5c8f4937e34045",
+    "improvement-v14/night_regimes_archive.py": "2c8fc2362a0cde4f893217c534fd33115865f0685ddb284c1ae8975b148ac0ea",
+    "improvement-v14/run_regimes.py": "da1affd71bac47bb1b2e7570c88960a5a33415f88434040390d8ea277646d1f5",
+    "improvement-v14/run_threshold_weather.py": "13ed0fc34dc7db2ead866a966084acbc1e67cc9615f69bf394f2afc40d1a75f9",
+    "improvement-v14/threshold_archive.py": "856f2c1afebdbdcbfc0b5f5d54393131ff0f691e96e47c313ae8d65bf63b476a",
+    "improvement-v14/threshold_weather.py": "531ad4722ff2c9ef851fea090136b06ea6731332e2d6f66287439f6c4069cf87",
+    "improvement-v15/day_thresholds_v15.py": "1ec6476529c24f8bad8a5df411e855a9a1f904deac04635d75117feae4d60091",
+    "improvement-v15/rain_donors.py": "97fc0b315dd4c1827a43f82152e7f42100a450f342d8c317fb454d7dd7beb78a",
+    "improvement-v15/rain_reservoir.py": "d69227a6e65289d5030a0fb744ac1fc53b3c0807252c840bd758b5b6d08c7aa2",
+    "improvement-v15/run_rain_reservoir.py": "6073436231a51bfdea3245045ffb85d9055248b4ac586c30e331542f4b0eff4f",
+    "improvement-v15/run_v15.py": "dd3d0d0bfb35921cf5f92cf7ad176e14b59751002eb81029e073aa81070d9a36",
+    "improvement-v15/screen_thermal_curve.py": "e1b230b00e8bf54b3e8243d7787d43cb79cf8eb6efce25e0796c6c4b0bf7186d",
+    "improvement-v15/seasonal_bias_native.py": "d6c6f1c77e71ffa9f9543a381f47a5a066e3add49c824c59aecbe28ed4372cc2",
+    "improvement-v16/run_v16.py": "dde1c1c2d33aefa91babdbe1a614c12ac88d4bf4d82e4bbc7371f06ad4aec73c",
+    "improvement-v16/seasonal_transition.py": "57511610031ec2069ee1b4f1c632533ecec7a0e3abf9dfbf21a79d941abc1ab0",
+    "improvement-v17/night_distribution.py": "a43cc1555e07b46e73709df1dd956e1b8177aedaf68872b22e0994f0f011e9f5",
+    "improvement-v17/night_evolution.py": "ebe6ff6df8207def46b69c80826db9e40a0fe884d8dfb7789edcd6289626153d",
+    "improvement-v17/night_freeze.py": "1033500e4770f5ecff7e696260be146d3dbb3750e0ebf678f36b1dc41f3c2127",
+    "improvement-v17/night_pathway.py": "ac2ad9b71ddcc8b6715747563169a4ae084a499c7048f1a0fbdd1e452dc998ff",
+    "improvement-v17/run_v17.py": "44ac35385109c5877bcce005fa78eff29f8a5cc2c6faf773503f41636d7afdc8",
+    "improvement-v18/local_response.py": "66521ab676010edfe088161a403bbb620289a17510c3b1c59d1988a5db187460",
+    "improvement-v18/persistence.py": "62a5c2cb46801d9b13d68a02930c60ee5f2a4d2fbc660e163ec8dd7d924844cd",
+    "improvement-v18/run_joint.py": "36bc4711842ed103768e855d9f369dc9bff55f2e57cb005e9600b15595862617",
+    "improvement-v18/run_rain.py": "35d3bd1ce9ba0d594eeed646ba8152eedf84062a8dd6fe1a29eedb04fab76b68",
+    "improvement-v18/run_thermal.py": "6dba6d5613ac4dd25c11aafa3639868287744907a3a8d3d5ae90caeedd9abbd5",
+    "improvement-v18/storm_response.py": "39caedf914bd579940f419804bf36e203f94d11fb785c8c6a3177cf3e2922a73",
+    "improvement-v18/v18_reference.py": "a90ac54f12c01719cc9f1acdad993b9cc7cecd51da981d02151e7f29f575edf8",
+    "improvement-v19/run_v19.py": "9b5a5d13e6838dcf25f010bfbf0af8da77000522a336e995d4edf3ee6b7c3b3f",
+    "improvement-v2/future_model.py": "97bd4f34b6b195a345977384ed047039fe372dce8271a863a4c4e1bda30d99fb",
+    "improvement-v2/future_runner.py": "bef7f71eb234103d0293dd9f6bb46be24716fa40df3de22d0e3325880a071997",
+    "improvement-v2/native_inputs.py": "f2f116ba5c4126394b07ab6d5aea8e52aa5b5f58c0d9ef52299d229ec516c407",
+    "improvement-v3/model_v3.py": "b8ee5dee08b5342c0f310cf59af6eecc9e751bc583a7b402b2e07b11011c9098",
+    "improvement-v3/prepare_v3.py": "11bc16eaac4b8b867261b7c156222752ae4ec267831bbcdc01c022339efd6b57",
+    "improvement-v3/run_v3.py": "e7a5afcc582fbe68cfad23b48db2a365ca4c3277523e5df6f42bf6799c969019",
+    "improvement-v4/calibrate_daily.py": "89e615c707759a287d35b33f40f370feaed0014d7d22d9260701a65a08bd6a6e",
+    "improvement-v4/index_cache.py": "8d48ff9306be6a864d98857353bd73da7d3e0c5a1a7c9316991ee635a40b9d17",
+    "improvement-v4/prepare_thresholds.py": "b4126e720a42c8ead62cdfdbd73660b1ab3ffd4c90cc71549cda4fb42cc87801",
+    "improvement-v4/project_monthly.py": "66d192eaa2468a55f3501b49f65fd9f834bdbef60eb93f3db6a959b4a6dd8281",
+    "improvement-v4/run_v4.py": "3f783f3f78a8e12ca757bd11d3f5bdcce246d91b208c93aad855c83047f137de",
+    "improvement-v5/calibrate_v5.py": "9757fc415f30563b60c8b56febb3b8ff7d8fe70d82baec7cc3a2f7a458ad9eeb",
+    "improvement-v5/run_v5.py": "0174bab2805dd9d4a07915925cf7b9dc263ef3415fe12551c132128462d07f81",
+    "improvement-v5/weather_moments.py": "f568323620e747a123eaa464243c994e0925875cc7f71199071be89a4a0039e2",
+    "improvement-v6/run_v6.py": "48be428a4ea67c8bf1eeb222988bc7dfb9bbf8274bc5039412cb3ef6b3c79a40",
+    "improvement-v7/calibrate_spells.py": "d35c528527db64f79b95f2599e9b1d8062918275ce759da7584ba5acd5686dab",
+    "improvement-v7/follow-up/temperature_check.py": "f0bbeea8b0f334d5c8ab1f70826ffbd175d94af6e515e57b91a04afb7a65ded2",
+    "improvement-v7/prepare_v7.py": "b1b65f87466f48838164938b01a95ac17f778681bd3441e6221b9580efeac8d3",
+    "improvement-v7/rain_spells.py": "351c2f8ddc873aab4f56ec57dc10148265459bd00a04a3928fe362a67dc4b3fa",
+    "improvement-v7/run_v7.py": "0d6b9df543cf6cf13732ba5f0b028e28ac60983c61a9c39b884bf96853c80a91",
+    "improvement-v8/history_temperature.py": "46ab787f1b10653bc4b3ac3110ebe2d6577a15a6e5865a4ac1255008f1d1bcee",
+    "improvement-v8/prepare_v8.py": "47446d6f4a9f3777c63236bb75f77d2982fc786919ef08fefec1d52d1c00d271",
+    "improvement-v8/run_v8.py": "2493eee2c8527970a808270b6677e0dda49c752e060a3620d3ea269d51dc8c02",
+    "improvement-v9/prepare_aerosols.py": "382f7e7192863c229a0efd58ee65ccf45135ad7b4703ad8aa0ba74854a7f21ac",
+    "improvement-v9/rain_aerosol.py": "2e7fabb8915fb8d13df8e54f177a75ce3e92529b3dde011b6f3da3d26655002c",
+    "improvement-v9/reference_v9.py": "71e06fffa5520b0f4e88f06f3bb3cc0411ab8b0a35efbd2b3254d9d9d4b8e862",
+    "improvement-v9/run_v9.py": "232f9574c995262d2c15f5e80f409c0b1747597f034d714997c2f17b8ef25a0d",
+    "upstream/rnNSE.py": "9565c61f10a73602191949b7b38bb66daecfa101815042fb86eca3ef290f36cb",
+    "upstream/src/index_metadata.py": "24fbef759b4cb2c2f5acf3982f3f56a2598aec3f404db6f17b5733cde7af7267",
+    "upstream/src/indices_xclim.py": "37c1826584bca4c3c815e2128741f5af9026c41deda0b19c6a27cfe2311b44c2",
+    "upstream/src/utils/indices_utils.py": "5785c4afbb1fb43e97408fc4201b549e4c14ff587719cb08f53e4df7458dad77",
+    "upstream/src/utils/kaggle_submission.py": "8cdbcd0eb4c73a119b5a0bb9a0c689bbe93d7e77d09d227e4658be6bcb0d9cf4",
+    "upstream/src/utils/original_data_values.py": "d55d47aef9f20394e25c7ac67a6081c953ad77b37f883d9c4a6e02f4ff769d71"
+  },
+  "donor_years": [
+    [
+      "ssp126",
+      2028
+    ],
+    [
+      "ssp126",
+      2029
+    ],
+    [
+      "ssp126",
+      2031
+    ],
+    [
+      "ssp126",
+      2037
+    ],
+    [
+      "ssp126",
+      2039
+    ],
+    [
+      "ssp126",
+      2040
+    ],
+    [
+      "ssp126",
+      2041
+    ],
+    [
+      "ssp126",
+      2043
+    ],
+    [
+      "ssp126",
+      2045
+    ],
+    [
+      "ssp126",
+      2046
+    ],
+    [
+      "ssp126",
+      2047
+    ],
+    [
+      "ssp126",
+      2049
+    ],
+    [
+      "ssp126",
+      2058
+    ],
+    [
+      "ssp126",
+      2059
+    ],
+    [
+      "ssp126",
+      2061
+    ],
+    [
+      "ssp126",
+      2063
+    ],
+    [
+      "ssp126",
+      2064
+    ],
+    [
+      "ssp126",
+      2065
+    ],
+    [
+      "ssp126",
+      2067
+    ],
+    [
+      "ssp126",
+      2069
+    ],
+    [
+      "ssp126",
+      2070
+    ],
+    [
+      "ssp126",
+      2071
+    ],
+    [
+      "ssp126",
+      2073
+    ],
+    [
+      "ssp126",
+      2075
+    ],
+    [
+      "ssp370",
+      2016
+    ],
+    [
+      "ssp370",
+      2017
+    ],
+    [
+      "ssp370",
+      2027
+    ],
+    [
+      "ssp370",
+      2028
+    ],
+    [
+      "ssp370",
+      2029
+    ],
+    [
+      "ssp370",
+      2031
+    ],
+    [
+      "ssp370",
+      2033
+    ],
+    [
+      "ssp370",
+      2035
+    ],
+    [
+      "ssp370",
+      2037
+    ],
+    [
+      "ssp370",
+      2039
+    ],
+    [
+      "ssp370",
+      2040
+    ],
+    [
+      "ssp370",
+      2041
+    ],
+    [
+      "ssp370",
+      2043
+    ],
+    [
+      "ssp370",
+      2045
+    ],
+    [
+      "ssp370",
+      2046
+    ],
+    [
+      "ssp370",
+      2047
+    ],
+    [
+      "ssp370",
+      2049
+    ],
+    [
+      "ssp370",
+      2051
+    ],
+    [
+      "ssp370",
+      2052
+    ],
+    [
+      "ssp370",
+      2053
+    ],
+    [
+      "ssp370",
+      2055
+    ],
+    [
+      "ssp370",
+      2057
+    ],
+    [
+      "ssp370",
+      2058
+    ],
+    [
+      "ssp370",
+      2059
+    ],
+    [
+      "ssp370",
+      2061
+    ],
+    [
+      "ssp370",
+      2063
+    ],
+    [
+      "ssp370",
+      2064
+    ],
+    [
+      "ssp370",
+      2065
+    ],
+    [
+      "ssp370",
+      2067
+    ],
+    [
+      "ssp370",
+      2069
+    ],
+    [
+      "ssp370",
+      2070
+    ],
+    [
+      "ssp370",
+      2071
+    ],
+    [
+      "ssp370",
+      2073
+    ],
+    [
+      "ssp370",
+      2075
+    ],
+    [
+      "ssp370",
+      2076
+    ],
+    [
+      "ssp370",
+      2077
+    ],
+    [
+      "ssp370",
+      2079
+    ],
+    [
+      "ssp370",
+      2081
+    ],
+    [
+      "ssp585",
+      2019
+    ],
+    [
+      "ssp585",
+      2021
+    ],
+    [
+      "ssp585",
+      2022
+    ],
+    [
+      "ssp585",
+      2023
+    ],
+    [
+      "ssp585",
+      2025
+    ],
+    [
+      "ssp585",
+      2027
+    ],
+    [
+      "ssp585",
+      2028
+    ],
+    [
+      "ssp585",
+      2029
+    ],
+    [
+      "ssp585",
+      2031
+    ],
+    [
+      "ssp585",
+      2034
+    ],
+    [
+      "ssp585",
+      2035
+    ],
+    [
+      "ssp585",
+      2037
+    ],
+    [
+      "ssp585",
+      2039
+    ],
+    [
+      "ssp585",
+      2040
+    ],
+    [
+      "ssp585",
+      2041
+    ],
+    [
+      "ssp585",
+      2043
+    ],
+    [
+      "ssp585",
+      2045
+    ],
+    [
+      "ssp585",
+      2046
+    ],
+    [
+      "ssp585",
+      2047
+    ],
+    [
+      "ssp585",
+      2049
+    ],
+    [
+      "ssp585",
+      2051
+    ],
+    [
+      "ssp585",
+      2052
+    ],
+    [
+      "ssp585",
+      2053
+    ],
+    [
+      "ssp585",
+      2055
+    ],
+    [
+      "ssp585",
+      2057
+    ],
+    [
+      "ssp585",
+      2058
+    ],
+    [
+      "ssp585",
+      2059
+    ],
+    [
+      "ssp585",
+      2061
+    ],
+    [
+      "ssp585",
+      2063
+    ],
+    [
+      "ssp585",
+      2064
+    ],
+    [
+      "ssp585",
+      2065
+    ],
+    [
+      "ssp585",
+      2067
+    ],
+    [
+      "ssp585",
+      2069
+    ],
+    [
+      "ssp585",
+      2070
+    ]
+  ],
+  "independently_replayed_rows": 49536,
+  "change_from_v18": {
+    "rows": 2396906,
+    "changed": {
+      "TXx": 2396264,
+      "TNn": 2396492,
+      "SU": 1287373,
+      "TR": 1120071,
+      "FD": 1205020,
+      "ID": 1177134,
+      "WSDI": 2392200,
+      "CSDI": 1987504,
+      "GSL": 844687,
+      "Rx5day": 2396898,
+      "CDD": 2388984,
+      "CWD": 2359373,
+      "R95p": 2396896,
+      "R10mm": 2141041,
+      "SDII": 2396892
+    },
+    "first_year": {
+      "TXx": 27859,
+      "TNn": 27869,
+      "SU": 14951,
+      "TR": 12222,
+      "FD": 13771,
+      "ID": 13514,
+      "WSDI": 27806,
+      "CSDI": 26796,
+      "GSL": 9257,
+      "Rx5day": 27871,
+      "CDD": 27779,
+      "CWD": 27478,
+      "R95p": 27871,
+      "R10mm": 24911,
+      "SDII": 27870
+    },
+    "max_absolute": {
+      "TXx": 0.50506591796875,
+      "TNn": 0.8019561767578125,
+      "SU": 5.96875,
+      "TR": 6.760406494140625,
+      "FD": 3.203125,
+      "ID": 5.296875,
+      "WSDI": 14.395843505859375,
+      "CSDI": 2.375,
+      "GSL": 19.114593505859375,
+      "Rx5day": 17.3392333984375,
+      "CDD": 15.651031494140625,
+      "CWD": 13.5625,
+      "R95p": 66.059814453125,
+      "R10mm": 1.8697891235351562,
+      "SDII": 0.3808598518371582
+    },
+    "max_relative": {
+      "TXx": 0.0018136710027102053,
+      "TNn": 0.003182106120518476,
+      "SU": 166666.6716337204,
+      "TR": 104166.6641831398,
+      "FD": 93750.0,
+      "ID": 72916.6641831398,
+      "WSDI": 1.9444443384806316,
+      "CSDI": 1125000.0,
+      "GSL": 3541666.7461395264,
+      "Rx5day": 0.37746987802256887,
+      "CDD": 0.11826481231271405,
+      "CWD": 0.33333328792027067,
+      "R95p": 0.23123834335191099,
+      "R10mm": 72916.6641831398,
+      "SDII": 0.2573023629877284
+    }
+  }
+}
